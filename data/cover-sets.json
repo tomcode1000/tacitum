@@ -153,5 +153,26 @@
       "Stamford Investment Trust Limited"
     ],
     "createdAt": "2026-11-13T12:52:56.722Z"
+  },
+  {
+    "jurisdiction": "GB",
+    "members": [
+      "BP P.L.C.",
+      "BRITISH AMERICAN TOBACCO P.L.C.",
+      "PRUDENTIAL P.L.C.",
+      "NEXT P.L.C."
+    ],
+    "createdAt": "2026-11-19T17:08:23.364Z"
+  },
+  {
+    "jurisdiction": "DE",
+    "members": [
+      "Siemens Aktiengesellschaft",
+      "Bayer Aktiengesellschaft",
+      "Volkswagen Aktiengesellschaft",
+      "Deutsche Bank Aktiengesellschaft"
+    ],
+    "createdAt": "2026-11-23T12:48:29.549Z",
+    "note": "hand-picked: large German issuers with the same legal form, names checked on GLEIF. Not covered by the GB attacker experiment."
   }
 ]

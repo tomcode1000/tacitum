@@ -1,0 +1,20 @@
+{
+  "startedAt": "2026-11-28T09:00:33.535Z",
+  "pool": "0xff7b916dee345bcba14a732685e50a9dc82de309",
+  "minAgeH": 6,
+  "spend": {
+    "skipped": "HTTP request failed.\n\nURL: https://sepolia.gateway.tenderly.co/\nRequest body: {\"method\":\"eth_blockNumber\"}\n\nDetails: fetch failed\nVersion: viem@2.57.16"
+  },
+  "deposit": {
+    "desk": "0x28fB5cC0B4161E246a990C4b6aA2f32Cb9BA9fF4",
+    "mintTx": "0xd368586e95e4169c126d91feadd90bb65f9c05d7d48a4b8107aeacac4497a4af",
+    "depositTx": "0x3e4696f3974329ac36b67e4184e8a1725960f0e143629188a1da6ef97b07ef0e"
+  },
+  "screened": [
+    {
+      "verdict": "approve",
+      "miner": 731002
+    }
+  ],
+  "finishedAt": "2026-11-28T09:10:42.465Z"
+}

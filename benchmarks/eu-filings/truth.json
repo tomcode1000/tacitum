@@ -1,0 +1,62 @@
+{
+ "frozenAt": "2026-11-27T13:19:01.974Z",
+ "source": "filings.xbrl.org",
+ "cases": [
+  {
+   "country": "GB",
+   "name": "CHESTERFIELD RESOURCES PLC",
+   "lei": "213800EF8I2TT767IU35",
+   "period_end": "2024-12-31",
+   "indexed": "2026-11-25"
+  },
+  {
+   "country": "FR",
+   "name": "MAISON POMMERY & ASSOCIES",
+   "lei": "969500M5EQJVDASURW53",
+   "period_end": "2025-12-31",
+   "indexed": "2026-09-08"
+  },
+  {
+   "country": "NL",
+   "name": "Envipco Holding N.V.",
+   "lei": "7245009QH646WM76PR25",
+   "period_end": "2025-12-31",
+   "indexed": "2026-07-21"
+  },
+  {
+   "country": "IT",
+   "name": "\"SOFTLAB - SOCIETA' PER AZIONI\" IN BREVE \"SOFTLAB S.P.A.\"",
+   "lei": "815600EE82868C20A274",
+   "period_end": "2025-12-31",
+   "indexed": "2026-06-11"
+  },
+  {
+   "country": "ES",
+   "name": "MAPFRE S.A.",
+   "lei": "95980020140005693107",
+   "period_end": "2025-12-31",
+   "indexed": "2026-10-20"
+  },
+  {
+   "country": "BE",
+   "name": "Ion Beam Applications",
+   "lei": "5493002RVRZ1S3CPUI26",
+   "period_end": "2025-12-31",
+   "indexed": "2026-05-12"
+  },
+  {
+   "country": "FI",
+   "name": "Luotea Oyj",
+   "lei": "743700Z9Z54VGHZA0028",
+   "period_end": "2025-12-31",
+   "indexed": "2026-09-02"
+  },
+  {
+   "country": "SE",
+   "name": "Desenio Group AB (publ)",
+   "lei": "64884XU1OA337HY7A137",
+   "period_end": "2025-12-31",
+   "indexed": "2026-10-28"
+  }
+ ]
+}

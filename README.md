@@ -6,6 +6,7 @@
 [![live demo](https://img.shields.io/badge/live%20demo-tacitum-c9a227)](https://tacitum.54-255-109-186.sslip.io)
 [![Telegraph](https://img.shields.io/badge/built%20on-Telegraph-1f2937)](https://telegraphprotocol.com)
 [![miner on Anjoman](https://img.shields.io/badge/miner-active%20on%20Anjoman-1f2937)](https://anjoman.ai/dashboard/explore/miners/tacitum-adverse-media)
+[![pool-depth miner](https://img.shields.io/badge/pool--depth%20miner-registered%207314403-1f2937)](depth-miner/README.md)
 
 **The private, compliant buying layer for [Telegraph](https://telegraphprotocol.com). Screen anyone. Tell no one. Prove everything.**
 
@@ -30,7 +31,7 @@ Telegraph Hackathon Season II, two entries:
 
 ## In one live run (15 Nov 2026, Sepolia)
 
-- A desk's deposit entered a pool where **every depositor is screened through Telegraph sanctions** first. The pool now holds 16 approved deposits.
+- A desk's deposit entered a pool where **every depositor is screened through Telegraph sanctions** first; that pool held 16 approved deposits. The current pool (v4) holds 31 (28 Nov 2026), each approved with a Telegraph receipt.
 - A zero-knowledge withdraw funded a **brand-new payer from the pool**, so the desk's wallet never appears.
 - The payer bought a full assessment of Barclays PLC **among 3 matched decoys**. Over 32 live runs the best attacker picks the real company 31% of the time (95% interval 18–49%) against a blind 25%.
 - News came from **our own adverse-media miner**, registered on Telegraph.

@@ -1,0 +1,1012 @@
+{
+ "at": "2026-11-27T13:26:38.199Z",
+ "payer": "0x0549f2404cF26F8459c339aB5220229de4eb66FF",
+ "params": [
+  "entity",
+  "period"
+ ],
+ "miners": [
+  {
+   "slug": "counterproof-filing-monitor",
+   "id": 731003,
+   "recent": 68
+  },
+  {
+   "slug": "verireceipt",
+   "id": 774921,
+   "recent": 20
+  },
+  {
+   "slug": "txlens",
+   "id": 9002,
+   "recent": 1
+  },
+  {
+   "slug": "livecert",
+   "id": 4433,
+   "recent": 1
+  }
+ ],
+ "results": [
+  {
+   "issuer": "CHESTERFIELD RESOURCES PLC",
+   "country": "GB",
+   "period_end": "2024-12-31",
+   "miner": "counterproof-filing-monitor",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "upstream call failed: status 502: {\"error\":{\"code\":\"UPSTREAM\",\"message\":\"SEC EDGAR could not be read; retry shortly\"}}",
+   "signal": null
+  },
+  {
+   "issuer": "CHESTERFIELD RESOURCES PLC",
+   "country": "GB",
+   "period_end": "2024-12-31",
+   "miner": "verireceipt",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "miner error 400 [INVALID_PERIOD]: Unparseable period: \"2024-12-31\"",
+   "signal": null
+  },
+  {
+   "issuer": "CHESTERFIELD RESOURCES PLC",
+   "country": "GB",
+   "period_end": "2024-12-31",
+   "miner": "txlens",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "entity": "CHESTERFIELD RESOURCES PLC",
+    "filing_count": 0,
+    "filings": [
+     "SCHEDULE 13G/A",
+     "8-K",
+     "10-Q",
+     "8-K",
+     "8-K"
+    ],
+    "urls": null
+   },
+   "signal": "0x7321f1b4f5088f922c7e1a51fdc9aad719d65c24cc955ca3880140bbf9852384"
+  },
+  {
+   "issuer": "CHESTERFIELD RESOURCES PLC",
+   "country": "GB",
+   "period_end": "2024-12-31",
+   "miner": "livecert",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "answer": "No US Federal Register document names CHESTERFIELD RESOURCES PLC.",
+    "checked_at": "2026-11-27T13:22:45.742Z",
+    "company": "CHESTERFIELD RESOURCES PLC",
+    "confidence": 0.7,
+    "counted_since": null,
+    "entity": "CHESTERFIELD RESOURCES PLC",
+    "filing_count": null,
+    "filings": [],
+    "form_asked": null,
+    "licensing": {
+     "endpoint_status": "unclear",
+     "ledger": "/sources",
+     "notices": [
+      "EU financial sanctions list: © European Union, reused under CC BY 4.0; names re-encoded into a search index.",
+      "UK Sanctions List (FCDO): contains public sector information licensed under the Open Government Licence v3.0."
+     ],
+     "upstreams": [
+      {
+       "source": "EU financial sanctions consolidated list (European Commission)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Federal Register (Office of the Federal Register)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Treasury OFAC",
+       "status": "licensed"
+      },
+      {
+       "source": "OFAC addresses list (0xB10C, GitHub)",
+       "status": "licensed"
+      },
+      {
+       "source": "US SEC EDGAR",
+       "status": "conditional"
+      },
+      {
+       "source": "UK Sanctions List (FCDO)",
+       "status": "conditional"
+      },
+      {
+       "source": "UN Security Council Consolidated List",
+       "status": "unclear"
+      }
+     ]
+    },
+    "reason": "No US Federal Register document names CHESTERFIELD RESOURCES PLC. No SEC registrant matching CHESTERFIELD RESOURCES PLC was found by name, so the count is of US Federal Register documents that name it, not EDGAR filings. A company known by another name (Google for Alphabet) is counted here too; ask with its registered name or ticker for its EDGAR filings.",
+    "receipt": {
+     "answered_at": "2026-11-27T13:22:45.742Z",
+     "deployment": "miner-dct0mdgdc-wukong4.vercel.app",
+     "from_cache": false,
+     "id": "b1721de7-6410-492b-95d0-75dd529333af",
+     "upstream": [
+      {
+       "method": "GET",
+       "ms": 40,
+       "started_at": "2026-11-27T13:22:45.701Z",
+       "status": 200,
+       "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22CHESTERFIELD+RESOURCES+PLC%22&order=newest&per_page=5&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=agencies&fields%5B%5D=document_number&fields%5B%5D=html_url"
+      }
+     ]
+    },
+    "register": "Federal Register",
+    "since": null,
+    "source_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22CHESTERFIELD+RESOURCES+PLC%22",
+    "urls": [],
+    "verdict": "not_filed"
+   },
+   "signal": "0x30768851920c4957332230623bedf5012000876f7079d15dbd5fa595c7faa64a"
+  },
+  {
+   "issuer": "MAISON POMMERY & ASSOCIES",
+   "country": "FR",
+   "period_end": "2025-12-31",
+   "miner": "counterproof-filing-monitor",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "upstream call failed: status 502: {\"error\":{\"code\":\"UPSTREAM\",\"message\":\"SEC EDGAR could not be read; retry shortly\"}}",
+   "signal": null
+  },
+  {
+   "issuer": "MAISON POMMERY & ASSOCIES",
+   "country": "FR",
+   "period_end": "2025-12-31",
+   "miner": "verireceipt",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "miner error 400 [INVALID_PERIOD]: Unparseable period: \"2025-12-31\"",
+   "signal": null
+  },
+  {
+   "issuer": "MAISON POMMERY & ASSOCIES",
+   "country": "FR",
+   "period_end": "2025-12-31",
+   "miner": "txlens",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "entity": "Maison Solutions Inc.",
+    "filing_count": 0,
+    "filings": [
+     "8-K for the period ending 2026-11-17, filed 2026-11-23 (items 3.01,5.02,9.01)",
+     "SCHEDULE 13G/A, filed 2026-11-06",
+     "8-K for the period ending 2026-09-23, filed 2026-09-29 (items 3.01,7.01,9.01)",
+     "SCHEDULE 13G, filed 2026-09-18"
+    ],
+    "urls": [
+     "https://www.sec.gov/Archives/edgar/data/1892292/000121390026122834/ea0312917-8k_maison.htm",
+     "https://www.sec.gov/Archives/edgar/data/1892292/000159588826000151/xslSCHEDULE_13G_X02/primary_doc.xml",
+     "https://www.sec.gov/Archives/edgar/data/1892292/000121390026104637/ea0306810-8k_maison.htm",
+     "https://www.sec.gov/Archives/edgar/data/1892292/000159588826000117/xslSCHEDULE_13G_X02/primary_doc.xml",
+     "https://www.sec.gov/Archives/edgar/data/1892292/000121390026093507/ea0303130-8k_maison.htm"
+    ]
+   },
+   "signal": "0x07895138e8398e69068cabf5c6612dc513d6cecacf30cdeb256263b4ca63577e"
+  },
+  {
+   "issuer": "MAISON POMMERY & ASSOCIES",
+   "country": "FR",
+   "period_end": "2025-12-31",
+   "miner": "livecert",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "answer": "No US Federal Register document names MAISON POMMERY & ASSOCIES.",
+    "checked_at": "2026-11-27T13:23:17.524Z",
+    "company": "MAISON POMMERY & ASSOCIES",
+    "confidence": 0.7,
+    "counted_since": null,
+    "entity": "MAISON POMMERY & ASSOCIES",
+    "filing_count": null,
+    "filings": [],
+    "form_asked": null,
+    "licensing": {
+     "endpoint_status": "unclear",
+     "ledger": "/sources",
+     "notices": [
+      "EU financial sanctions list: © European Union, reused under CC BY 4.0; names re-encoded into a search index.",
+      "UK Sanctions List (FCDO): contains public sector information licensed under the Open Government Licence v3.0."
+     ],
+     "upstreams": [
+      {
+       "source": "EU financial sanctions consolidated list (European Commission)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Federal Register (Office of the Federal Register)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Treasury OFAC",
+       "status": "licensed"
+      },
+      {
+       "source": "OFAC addresses list (0xB10C, GitHub)",
+       "status": "licensed"
+      },
+      {
+       "source": "US SEC EDGAR",
+       "status": "conditional"
+      },
+      {
+       "source": "UK Sanctions List (FCDO)",
+       "status": "conditional"
+      },
+      {
+       "source": "UN Security Council Consolidated List",
+       "status": "unclear"
+      }
+     ]
+    },
+    "reason": "No US Federal Register document names MAISON POMMERY & ASSOCIES. No SEC registrant matching MAISON POMMERY & ASSOCIES was found by name, so the count is of US Federal Register documents that name it, not EDGAR filings. A company known by another name (Google for Alphabet) is counted here too; ask with its registered name or ticker for its EDGAR filings.",
+    "receipt": {
+     "answered_at": "2026-11-27T13:23:17.524Z",
+     "deployment": "miner-dct0mdgdc-wukong4.vercel.app",
+     "from_cache": false,
+     "id": "6103312e-c91e-46d4-ac8d-aa704364f2fe",
+     "upstream": [
+      {
+       "method": "GET",
+       "ms": 29,
+       "started_at": "2026-11-27T13:23:17.494Z",
+       "status": 200,
+       "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22MAISON+POMMERY+%26+ASSOCIES%22&order=newest&per_page=5&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=agencies&fields%5B%5D=document_number&fields%5B%5D=html_url"
+      }
+     ]
+    },
+    "register": "Federal Register",
+    "since": null,
+    "source_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22MAISON+POMMERY+%26+ASSOCIES%22",
+    "urls": [],
+    "verdict": "not_filed"
+   },
+   "signal": "0xea8fba4fd47e4ebf88c8ecd6f52388d297d243dab9d49a70bfa76a7cd1b439f2"
+  },
+  {
+   "issuer": "Envipco Holding N.V.",
+   "country": "NL",
+   "period_end": "2025-12-31",
+   "miner": "counterproof-filing-monitor",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "upstream call failed: status 502: {\"error\":{\"code\":\"UPSTREAM\",\"message\":\"SEC EDGAR could not be read; retry shortly\"}}",
+   "signal": null
+  },
+  {
+   "issuer": "Envipco Holding N.V.",
+   "country": "NL",
+   "period_end": "2025-12-31",
+   "miner": "verireceipt",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "could not route this question now, try again later",
+   "signal": null
+  },
+  {
+   "issuer": "Envipco Holding N.V.",
+   "country": "NL",
+   "period_end": "2025-12-31",
+   "miner": "txlens",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "entity": "NLI HOLDINGS, INC.",
+    "filing_count": null,
+    "filings": [
+     "10-Q",
+     "8-K",
+     "8-K",
+     "10-Q",
+     "8-K"
+    ],
+    "urls": null
+   },
+   "signal": "0x27adf829de9709595300afe83f078fbfaa0ee87e20eafd98d575e18a9ba264c5"
+  },
+  {
+   "issuer": "Envipco Holding N.V.",
+   "country": "NL",
+   "period_end": "2025-12-31",
+   "miner": "livecert",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "answer": "No US Federal Register document names Envipco Holding N.V..",
+    "checked_at": "2026-11-27T13:23:35.030Z",
+    "company": "Envipco Holding N.V.",
+    "confidence": 0.7,
+    "counted_since": null,
+    "entity": "Envipco Holding N.V.",
+    "filing_count": null,
+    "filings": [],
+    "form_asked": null,
+    "licensing": {
+     "endpoint_status": "unclear",
+     "ledger": "/sources",
+     "notices": [
+      "EU financial sanctions list: © European Union, reused under CC BY 4.0; names re-encoded into a search index.",
+      "UK Sanctions List (FCDO): contains public sector information licensed under the Open Government Licence v3.0."
+     ],
+     "upstreams": [
+      {
+       "source": "EU financial sanctions consolidated list (European Commission)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Federal Register (Office of the Federal Register)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Treasury OFAC",
+       "status": "licensed"
+      },
+      {
+       "source": "OFAC addresses list (0xB10C, GitHub)",
+       "status": "licensed"
+      },
+      {
+       "source": "US SEC EDGAR",
+       "status": "conditional"
+      },
+      {
+       "source": "UK Sanctions List (FCDO)",
+       "status": "conditional"
+      },
+      {
+       "source": "UN Security Council Consolidated List",
+       "status": "unclear"
+      }
+     ]
+    },
+    "reason": "No US Federal Register document names Envipco Holding N.V.. No SEC registrant matching Envipco Holding N.V. was found by name, so the count is of US Federal Register documents that name it, not EDGAR filings. A company known by another name (Google for Alphabet) is counted here too; ask with its registered name or ticker for its EDGAR filings.",
+    "receipt": {
+     "answered_at": "2026-11-27T13:23:35.030Z",
+     "deployment": "miner-dct0mdgdc-wukong4.vercel.app",
+     "from_cache": false,
+     "id": "4ab7cf77-fa34-4ee0-bad8-e909d46d62c7",
+     "upstream": [
+      {
+       "method": "GET",
+       "ms": 33,
+       "started_at": "2026-11-27T13:23:34.996Z",
+       "status": 200,
+       "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Envipco+Holding+N.V.%22&order=newest&per_page=5&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=agencies&fields%5B%5D=document_number&fields%5B%5D=html_url"
+      }
+     ]
+    },
+    "register": "Federal Register",
+    "since": null,
+    "source_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Envipco+Holding+N.V.%22",
+    "urls": [],
+    "verdict": "not_filed"
+   },
+   "signal": "0x6b29ad78f0e8f7cbfc5bd67bc437dd6021b743931cf900f1592df91733329a3c"
+  },
+  {
+   "issuer": "\"SOFTLAB - SOCIETA' PER AZIONI\" IN BREVE \"SOFTLAB S.P.A.\"",
+   "country": "IT",
+   "period_end": "2025-12-31",
+   "miner": "counterproof-filing-monitor",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "upstream call failed: status 502: {\"error\":{\"code\":\"UPSTREAM\",\"message\":\"SEC EDGAR could not be read; retry shortly\"}}",
+   "signal": null
+  },
+  {
+   "issuer": "\"SOFTLAB - SOCIETA' PER AZIONI\" IN BREVE \"SOFTLAB S.P.A.\"",
+   "country": "IT",
+   "period_end": "2025-12-31",
+   "miner": "verireceipt",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "miner error 400 [INVALID_PERIOD]: Unparseable period: \"2025-12-31\"",
+   "signal": null
+  },
+  {
+   "issuer": "\"SOFTLAB - SOCIETA' PER AZIONI\" IN BREVE \"SOFTLAB S.P.A.\"",
+   "country": "IT",
+   "period_end": "2025-12-31",
+   "miner": "txlens",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "entity": "GARTNER INC",
+    "filing_count": null,
+    "filings": null,
+    "urls": null
+   },
+   "signal": "0xbc6ce5ce24b820db20cc5027a6eef92e5902e97ec4ec0d3a2f21551b9e5f545c"
+  },
+  {
+   "issuer": "\"SOFTLAB - SOCIETA' PER AZIONI\" IN BREVE \"SOFTLAB S.P.A.\"",
+   "country": "IT",
+   "period_end": "2025-12-31",
+   "miner": "livecert",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "answer": "No US Federal Register document names \"SOFTLAB - SOCIETA' PER AZIONI\" IN BREVE \"SOFTLAB S.P.A.\".",
+    "checked_at": "2026-11-27T13:23:57.944Z",
+    "company": "\"SOFTLAB - SOCIETA' PER AZIONI\" IN BREVE \"SOFTLAB S.P.A.\"",
+    "confidence": 0.7,
+    "counted_since": null,
+    "entity": "\"SOFTLAB - SOCIETA' PER AZIONI\" IN BREVE \"SOFTLAB S.P.A.\"",
+    "filing_count": null,
+    "filings": [],
+    "form_asked": null,
+    "licensing": {
+     "endpoint_status": "unclear",
+     "ledger": "/sources",
+     "notices": [
+      "EU financial sanctions list: © European Union, reused under CC BY 4.0; names re-encoded into a search index.",
+      "UK Sanctions List (FCDO): contains public sector information licensed under the Open Government Licence v3.0."
+     ],
+     "upstreams": [
+      {
+       "source": "EU financial sanctions consolidated list (European Commission)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Federal Register (Office of the Federal Register)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Treasury OFAC",
+       "status": "licensed"
+      },
+      {
+       "source": "OFAC addresses list (0xB10C, GitHub)",
+       "status": "licensed"
+      },
+      {
+       "source": "US SEC EDGAR",
+       "status": "conditional"
+      },
+      {
+       "source": "UK Sanctions List (FCDO)",
+       "status": "conditional"
+      },
+      {
+       "source": "UN Security Council Consolidated List",
+       "status": "unclear"
+      }
+     ]
+    },
+    "reason": "No US Federal Register document names \"SOFTLAB - SOCIETA' PER AZIONI\" IN BREVE \"SOFTLAB S.P.A.\". No SEC registrant matching \"SOFTLAB - SOCIETA' PER AZIONI\" IN BREVE \"SOFTLAB S.P.A.\" was found by name, so the count is of US Federal Register documents that name it, not EDGAR filings. A company known by another name (Google for Alphabet) is counted here too; ask with its registered name or ticker for its EDGAR filings.",
+    "receipt": {
+     "answered_at": "2026-11-27T13:23:57.944Z",
+     "deployment": "miner-dct0mdgdc-wukong4.vercel.app",
+     "from_cache": false,
+     "id": "52aab8ff-d030-4d68-b077-544a0b5afe8b",
+     "upstream": [
+      {
+       "method": "GET",
+       "ms": 29,
+       "started_at": "2026-11-27T13:23:57.915Z",
+       "status": 200,
+       "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22SOFTLAB+-+SOCIETA%27+PER+AZIONI+IN+BREVE+SOFTLAB+S.P.A.%22&order=newest&per_page=5&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=agencies&fields%5B%5D=document_number&fields%5B%5D=html_url"
+      }
+     ]
+    },
+    "register": "Federal Register",
+    "since": null,
+    "source_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22SOFTLAB+-+SOCIETA%27+PER+AZIONI+IN+BREVE+SOFTLAB+S.P.A.%22",
+    "urls": [],
+    "verdict": "not_filed"
+   },
+   "signal": "0x1165698e83c557041d072d2b087baab2d549307b9784ce0979a8b0c40eb1044d"
+  },
+  {
+   "issuer": "MAPFRE S.A.",
+   "country": "ES",
+   "period_end": "2025-12-31",
+   "miner": "counterproof-filing-monitor",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "upstream call failed: circuit opened due to repeated failures",
+   "signal": null
+  },
+  {
+   "issuer": "MAPFRE S.A.",
+   "country": "ES",
+   "period_end": "2025-12-31",
+   "miner": "verireceipt",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "could not route this question now, try again later",
+   "signal": null
+  },
+  {
+   "issuer": "MAPFRE S.A.",
+   "country": "ES",
+   "period_end": "2025-12-31",
+   "miner": "txlens",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "entity": "MAPFRE S.A.",
+    "filing_count": null,
+    "filings": null,
+    "urls": null
+   },
+   "signal": "0xa822b00f5be4a8d51e92a3592d4a3f5f690c0f4f8ea654ab41e0aaea17be7aef"
+  },
+  {
+   "issuer": "MAPFRE S.A.",
+   "country": "ES",
+   "period_end": "2025-12-31",
+   "miner": "livecert",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "answer": "No US Federal Register document names MAPFRE S.A..",
+    "checked_at": "2026-11-27T13:24:14.210Z",
+    "company": "MAPFRE S.A.",
+    "confidence": 0.7,
+    "counted_since": null,
+    "entity": "MAPFRE S.A.",
+    "filing_count": null,
+    "filings": [],
+    "form_asked": null,
+    "licensing": {
+     "endpoint_status": "unclear",
+     "ledger": "/sources",
+     "notices": [
+      "EU financial sanctions list: © European Union, reused under CC BY 4.0; names re-encoded into a search index.",
+      "UK Sanctions List (FCDO): contains public sector information licensed under the Open Government Licence v3.0."
+     ],
+     "upstreams": [
+      {
+       "source": "EU financial sanctions consolidated list (European Commission)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Federal Register (Office of the Federal Register)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Treasury OFAC",
+       "status": "licensed"
+      },
+      {
+       "source": "OFAC addresses list (0xB10C, GitHub)",
+       "status": "licensed"
+      },
+      {
+       "source": "US SEC EDGAR",
+       "status": "conditional"
+      },
+      {
+       "source": "UK Sanctions List (FCDO)",
+       "status": "conditional"
+      },
+      {
+       "source": "UN Security Council Consolidated List",
+       "status": "unclear"
+      }
+     ]
+    },
+    "reason": "No US Federal Register document names MAPFRE S.A.. No SEC registrant matching MAPFRE S.A. was found by name, so the count is of US Federal Register documents that name it, not EDGAR filings. A company known by another name (Google for Alphabet) is counted here too; ask with its registered name or ticker for its EDGAR filings.",
+    "receipt": {
+     "answered_at": "2026-11-27T13:24:14.210Z",
+     "deployment": "miner-dct0mdgdc-wukong4.vercel.app",
+     "from_cache": false,
+     "id": "3fa1736c-e484-43a7-a208-3eb68ccc85fa",
+     "upstream": [
+      {
+       "method": "GET",
+       "ms": 352,
+       "started_at": "2026-11-27T13:24:13.857Z",
+       "status": 200,
+       "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22MAPFRE+S.A.%22&order=newest&per_page=5&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=agencies&fields%5B%5D=document_number&fields%5B%5D=html_url"
+      }
+     ]
+    },
+    "register": "Federal Register",
+    "since": null,
+    "source_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22MAPFRE+S.A.%22",
+    "urls": [],
+    "verdict": "not_filed"
+   },
+   "signal": "0xf25c9c65b498ad87dce4097b348f886dad1887ecada969638f16a6d58631603a"
+  },
+  {
+   "issuer": "Ion Beam Applications",
+   "country": "BE",
+   "period_end": "2025-12-31",
+   "miner": "counterproof-filing-monitor",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "upstream call failed: circuit open",
+   "signal": null
+  },
+  {
+   "issuer": "Ion Beam Applications",
+   "country": "BE",
+   "period_end": "2025-12-31",
+   "miner": "verireceipt",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "miner error 400 [INVALID_PERIOD]: Unparseable period: \"2025-12-31\"",
+   "signal": null
+  },
+  {
+   "issuer": "Ion Beam Applications",
+   "country": "BE",
+   "period_end": "2025-12-31",
+   "miner": "txlens",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "entity": "Ion Beam Applications",
+    "filing_count": 0,
+    "filings": [
+     "SCHEDULE 13G/A",
+     "10-Q",
+     "8-K",
+     "SCHEDULE 13G/A",
+     "SCHEDULE 13G/A"
+    ],
+    "urls": [
+     "https://www.sec.gov/Archives/edgar/data/1745999/000110465926126822/xslSCHEDULE_13G_X02/primary_doc.xml",
+     "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/beam-20260930.htm",
+     "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444454/beam-20261103.htm",
+     "https://www.sec.gov/Archives/edgar/data/1745999/000110465926096939/xslSCHEDULE_13G_X02/primary_doc.xml",
+     "https://www.sec.gov/Archives/edgar/data/1745999/000090883426000397/xslSCHEDULE_13G_X02/primary_doc.xml"
+    ]
+   },
+   "signal": "0xc836ceb44ae60abc5d8f44dc04e0ea472a053ba282968ce7c4f47dde24d6bf01"
+  },
+  {
+   "issuer": "Ion Beam Applications",
+   "country": "BE",
+   "period_end": "2025-12-31",
+   "miner": "livecert",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "answer": "The latest US Federal Register document naming Ion Beam Applications is Rule, Food and Drug Administration, published 2007-04-09: Irradiation in the Production, Processing and Handling of Food, at https://www.federalregister.gov/documents/2007/04/09/E7-6646/irradiation-in-the-production-processing-and-handling-of-food.",
+    "checked_at": "2026-11-27T13:24:38.376Z",
+    "company": "Ion Beam Applications",
+    "confidence": 0.7,
+    "counted_since": null,
+    "entity": "Ion Beam Applications",
+    "filing_count": null,
+    "filings": [
+     "Rule, Food and Drug Administration, published 2007-04-09: Irradiation in the Production, Processing and Handling of Food",
+     "Rule, Food and Drug Administration, published 2004-12-23: Irradiation in the Production, Processing and Handling of Food",
+     "Notice, Environmental Protection Agency, published 2003-07-18: Proposed CERCLA Section 122(h)(1) Administrative Agreement for Recovery of Response Costs for the Radiation Technology, Inc. Superfund Site, Rockaway Township, Morris County, NJ",
+     "Notice, Food and Drug Administration, published 2003-03-13: Ion Beam Applications; Filing of Food Additive Petition",
+     "Notice, Federal Trade Commission, published 1999-09-01: Granting of Request for Early Termination of the Waiting Period Under the Premerger Notification Rules"
+    ],
+    "form_asked": null,
+    "licensing": {
+     "endpoint_status": "unclear",
+     "ledger": "/sources",
+     "notices": [
+      "EU financial sanctions list: © European Union, reused under CC BY 4.0; names re-encoded into a search index.",
+      "UK Sanctions List (FCDO): contains public sector information licensed under the Open Government Licence v3.0."
+     ],
+     "upstreams": [
+      {
+       "source": "EU financial sanctions consolidated list (European Commission)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Federal Register (Office of the Federal Register)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Treasury OFAC",
+       "status": "licensed"
+      },
+      {
+       "source": "OFAC addresses list (0xB10C, GitHub)",
+       "status": "licensed"
+      },
+      {
+       "source": "US SEC EDGAR",
+       "status": "conditional"
+      },
+      {
+       "source": "UK Sanctions List (FCDO)",
+       "status": "conditional"
+      },
+      {
+       "source": "UN Security Council Consolidated List",
+       "status": "unclear"
+      }
+     ]
+    },
+    "reason": "The latest US Federal Register document naming Ion Beam Applications is Rule, Food and Drug Administration, published 2007-04-09: Irradiation in the Production, Processing and Handling of Food, at https://www.federalregister.gov/documents/2007/04/09/E7-6646/irradiation-in-the-production-processing-and-handling-of-food. No SEC registrant matching Ion Beam Applications was found by name, so the count is of US Federal Register documents that name it, not EDGAR filings. A company known by another name (Google for Alphabet) is counted here too; ask with its registered name or ticker for its EDGAR filings.",
+    "receipt": {
+     "answered_at": "2026-11-27T13:24:38.376Z",
+     "deployment": "miner-dct0mdgdc-wukong4.vercel.app",
+     "from_cache": false,
+     "id": "57ff45ba-c199-4b03-b612-245c5144b52b",
+     "upstream": [
+      {
+       "method": "GET",
+       "ms": 71,
+       "started_at": "2026-11-27T13:24:38.303Z",
+       "status": 200,
+       "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Ion+Beam+Applications%22&order=newest&per_page=5&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=agencies&fields%5B%5D=document_number&fields%5B%5D=html_url"
+      }
+     ]
+    },
+    "register": "Federal Register",
+    "since": null,
+    "source_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Ion+Beam+Applications%22",
+    "urls": [
+     "https://www.federalregister.gov/documents/2007/04/09/E7-6646/irradiation-in-the-production-processing-and-handling-of-food",
+     "https://www.federalregister.gov/documents/2004/12/23/04-28043/irradiation-in-the-production-processing-and-handling-of-food",
+     "https://www.federalregister.gov/documents/2003/07/18/03-18158/proposed-cercla-section-122h1-administrative-agreement-for-recovery-of-response-costs-for-the",
+     "https://www.federalregister.gov/documents/2003/03/13/03-5955/ion-beam-applications-filing-of-food-additive-petition",
+     "https://www.federalregister.gov/documents/1999/09/01/99-22673/granting-of-request-for-early-termination-of-the-waiting-period-under-the-premerger-notification"
+    ],
+    "verdict": "filed"
+   },
+   "signal": "0x4e9dc07c5a33a7b77708e36ff599b4aaee0b3fdc7149f6ca3ba4d9d5b4dbd542"
+  },
+  {
+   "issuer": "Luotea Oyj",
+   "country": "FI",
+   "period_end": "2025-12-31",
+   "miner": "counterproof-filing-monitor",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "upstream call failed: status 502: {\"error\":{\"code\":\"UPSTREAM\",\"message\":\"SEC EDGAR could not be read; retry shortly\"}}",
+   "signal": null
+  },
+  {
+   "issuer": "Luotea Oyj",
+   "country": "FI",
+   "period_end": "2025-12-31",
+   "miner": "verireceipt",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "miner error 400 [INVALID_PERIOD]: Unparseable period: \"2025-12-31\"",
+   "signal": null
+  },
+  {
+   "issuer": "Luotea Oyj",
+   "country": "FI",
+   "period_end": "2025-12-31",
+   "miner": "txlens",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "entity": "Luotea Oyj",
+    "filing_count": 0,
+    "filings": null,
+    "urls": null
+   },
+   "signal": "0xd82f2b56b217206d9d86041397b4c199561065468b3199b9ee4e5adb0e96d7d9"
+  },
+  {
+   "issuer": "Luotea Oyj",
+   "country": "FI",
+   "period_end": "2025-12-31",
+   "miner": "livecert",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "answer": "No US Federal Register document names Luotea Oyj.",
+    "checked_at": "2026-11-27T13:24:56.259Z",
+    "company": "Luotea Oyj",
+    "confidence": 0.7,
+    "counted_since": null,
+    "entity": "Luotea Oyj",
+    "filing_count": null,
+    "filings": [],
+    "form_asked": null,
+    "licensing": {
+     "endpoint_status": "unclear",
+     "ledger": "/sources",
+     "notices": [
+      "EU financial sanctions list: © European Union, reused under CC BY 4.0; names re-encoded into a search index.",
+      "UK Sanctions List (FCDO): contains public sector information licensed under the Open Government Licence v3.0."
+     ],
+     "upstreams": [
+      {
+       "source": "EU financial sanctions consolidated list (European Commission)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Federal Register (Office of the Federal Register)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Treasury OFAC",
+       "status": "licensed"
+      },
+      {
+       "source": "OFAC addresses list (0xB10C, GitHub)",
+       "status": "licensed"
+      },
+      {
+       "source": "US SEC EDGAR",
+       "status": "conditional"
+      },
+      {
+       "source": "UK Sanctions List (FCDO)",
+       "status": "conditional"
+      },
+      {
+       "source": "UN Security Council Consolidated List",
+       "status": "unclear"
+      }
+     ]
+    },
+    "reason": "No US Federal Register document names Luotea Oyj. No SEC registrant matching Luotea Oyj was found by name, so the count is of US Federal Register documents that name it, not EDGAR filings. A company known by another name (Google for Alphabet) is counted here too; ask with its registered name or ticker for its EDGAR filings.",
+    "receipt": {
+     "answered_at": "2026-11-27T13:24:56.259Z",
+     "deployment": "miner-dct0mdgdc-wukong4.vercel.app",
+     "from_cache": false,
+     "id": "9121386b-ae16-46e1-877b-416fd4f9e49f",
+     "upstream": [
+      {
+       "method": "GET",
+       "ms": 34,
+       "started_at": "2026-11-27T13:24:56.224Z",
+       "status": 200,
+       "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Luotea+Oyj%22&order=newest&per_page=5&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=agencies&fields%5B%5D=document_number&fields%5B%5D=html_url"
+      }
+     ]
+    },
+    "register": "Federal Register",
+    "since": null,
+    "source_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Luotea+Oyj%22",
+    "urls": [],
+    "verdict": "not_filed"
+   },
+   "signal": "0xbcbfc7476b6cd89efb753e865e5797d7a5961a7964a4200a1366fefda2a9ed06"
+  },
+  {
+   "issuer": "Desenio Group AB (publ)",
+   "country": "SE",
+   "period_end": "2025-12-31",
+   "miner": "counterproof-filing-monitor",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "upstream call failed: status 502: {\"error\":{\"code\":\"UPSTREAM\",\"message\":\"SEC EDGAR could not be read; retry shortly\"}}",
+   "signal": null
+  },
+  {
+   "issuer": "Desenio Group AB (publ)",
+   "country": "SE",
+   "period_end": "2025-12-31",
+   "miner": "verireceipt",
+   "ok": false,
+   "mentionsPeriod": false,
+   "result": null,
+   "error": "miner error 400 [INVALID_PERIOD]: Unparseable period: \"2025-12-31\"",
+   "signal": null
+  },
+  {
+   "issuer": "Desenio Group AB (publ)",
+   "country": "SE",
+   "period_end": "2025-12-31",
+   "miner": "txlens",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "entity": "Desenio Group AB (publ)",
+    "filing_count": null,
+    "filings": [
+     "8-K for the period ending 2026-11-18, filed 2026-11-19 (items 5.07)",
+     "8-K for the period ending 2026-11-11, filed 2026-11-12 (items 7.01,9.01)",
+     "10-Q for the period ending 2026-09-30, filed 2026-10-29",
+     "8-K for the period ending 2026-10-27, filed 2026-10-27 (items 2.02,9.01)"
+    ],
+    "urls": null
+   },
+   "signal": "0xbfe7b5c05966f86e0f743bed097e493dd4a54e639b43707440be949420272eca"
+  },
+  {
+   "issuer": "Desenio Group AB (publ)",
+   "country": "SE",
+   "period_end": "2025-12-31",
+   "miner": "livecert",
+   "ok": true,
+   "mentionsPeriod": false,
+   "result": {
+    "answer": "No US Federal Register document names Desenio Group AB.",
+    "checked_at": "2026-11-27T13:25:16.518Z",
+    "company": "Desenio Group AB",
+    "confidence": 0.7,
+    "counted_since": null,
+    "entity": "Desenio Group AB",
+    "filing_count": null,
+    "filings": [],
+    "form_asked": null,
+    "licensing": {
+     "endpoint_status": "unclear",
+     "ledger": "/sources",
+     "notices": [
+      "EU financial sanctions list: © European Union, reused under CC BY 4.0; names re-encoded into a search index.",
+      "UK Sanctions List (FCDO): contains public sector information licensed under the Open Government Licence v3.0."
+     ],
+     "upstreams": [
+      {
+       "source": "EU financial sanctions consolidated list (European Commission)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Federal Register (Office of the Federal Register)",
+       "status": "conditional"
+      },
+      {
+       "source": "US Treasury OFAC",
+       "status": "licensed"
+      },
+      {
+       "source": "OFAC addresses list (0xB10C, GitHub)",
+       "status": "licensed"
+      },
+      {
+       "source": "US SEC EDGAR",
+       "status": "conditional"
+      },
+      {
+       "source": "UK Sanctions List (FCDO)",
+       "status": "conditional"
+      },
+      {
+       "source": "UN Security Council Consolidated List",
+       "status": "unclear"
+      }
+     ]
+    },
+    "reason": "No US Federal Register document names Desenio Group AB. No SEC registrant matching Desenio Group AB was found by name, so the count is of US Federal Register documents that name it, not EDGAR filings. A company known by another name (Google for Alphabet) is counted here too; ask with its registered name or ticker for its EDGAR filings.",
+    "receipt": {
+     "answered_at": "2026-11-27T13:25:16.518Z",
+     "deployment": "miner-dct0mdgdc-wukong4.vercel.app",
+     "from_cache": false,
+     "id": "61679d08-b07b-452d-a704-f508449bba79",
+     "upstream": [
+      {
+       "method": "GET",
+       "ms": 32,
+       "started_at": "2026-11-27T13:25:16.485Z",
+       "status": 200,
+       "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Desenio+Group+AB%22&order=newest&per_page=5&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=publication_date&fields%5B%5D=agencies&fields%5B%5D=document_number&fields%5B%5D=html_url"
+      }
+     ]
+    },
+    "register": "Federal Register",
+    "since": null,
+    "source_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Desenio+Group+AB%22",
+    "urls": [],
+    "verdict": "not_filed"
+   },
+   "signal": "0x0a43d1c789a8bc3cebe08757c3dd1aceaf3741e3ef76050c103272abbc55465b"
+  }
+ ]
+}

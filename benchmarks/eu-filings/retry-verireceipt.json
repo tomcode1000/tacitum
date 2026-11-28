@@ -1,0 +1,35 @@
+[
+ {
+  "entity": "MAPFRE S.A.",
+  "period": "2025",
+  "ok": true,
+  "result": {
+   "entity": "MAPFRE S.A.",
+   "filing_count": 0,
+   "filings": null,
+   "urls": null
+  }
+ },
+ {
+  "entity": "Envipco Holding N.V.",
+  "period": "2025",
+  "ok": true,
+  "result": {
+   "entity": "Envipco Holding N.V.",
+   "filing_count": null,
+   "filings": null,
+   "urls": null
+  }
+ },
+ {
+  "entity": "Desenio Group AB (publ)",
+  "period": "2025",
+  "ok": true,
+  "result": {
+   "entity": "Desenio Group AB (publ)",
+   "filing_count": null,
+   "filings": null,
+   "urls": null
+  }
+ }
+]

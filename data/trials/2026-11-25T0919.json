@@ -1,0 +1,15 @@
+{
+  "startedAt": "2026-11-25T09:19:13.549Z",
+  "pool": "0xff7b916dee345bcba14a732685e50a9dc82de309",
+  "minAgeH": 6,
+  "spend": {
+    "skipped": "2 desk note(s) waiting for cover: each needs 3 newer approved deposits before it can be spent"
+  },
+  "deposit": {
+    "desk": "0x31E02C01CaE7Bd1aC04F0B57d6da6a95ADc19661",
+    "mintTx": "0xf9b4292f88d5dfa4bcd414f85ce5757d4ed265ff41cf8d4fe757541b7a1689bc",
+    "depositTx": "0xe83dc2bd5a89d74b9f65467972c747663d5318c95562763c6bda27104e7fe403"
+  },
+  "screened": [],
+  "finishedAt": "2026-11-25T09:22:06.004Z"
+}

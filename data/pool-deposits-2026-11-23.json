@@ -1,0 +1,48 @@
+{
+  "pool": "0xff7b916dee345bcba14a732685e50a9dc82de309",
+  "ranAt": "2026-11-23T12:46:14.282Z",
+  "depositors": 3,
+  "approved": 2,
+  "approvedSet": 21,
+  "deposits": [
+    {
+      "address": "0xa74E778bcbd7648934AFB2AF76b879c8C400EB60",
+      "depositTx": "0x754510041a17b53590b95a470486865fab11d681a548722af73c934d64576513"
+    },
+    {
+      "address": "0x78Ff7107D38DB96c1bc5E884cbaA30512aB23cD4",
+      "depositTx": "0x9d3a55e0cda6ee0466d55f19288e51ee845e5285002925e98f9c4612e94cd752"
+    },
+    {
+      "address": "0x5a0d6602a6346f3D6B153c24cF800Ca1834F8d8E",
+      "depositTx": "0x612c41ec5a85e9adc2471cb3fa7ef3f23a36e3ab1907d5986e398d99c8dc31ae"
+    }
+  ],
+  "screening": [
+    {
+      "depositor": "0xa74E778bcbd7648934AFB2AF76b879c8C400EB60",
+      "verdict": "approve",
+      "matched": false,
+      "score": 0,
+      "signal": "0xa6bae33724e833827ed11af47f13611980d85bf20ab601e27996fb2641d928ed",
+      "tx": "0xb0d6a03ac7f8f4ea5760b70dfd15953a0800c50016d3a2b7de8b6cda2c58567b"
+    },
+    {
+      "depositor": "0x78Ff7107D38DB96c1bc5E884cbaA30512aB23cD4",
+      "verdict": "approve",
+      "matched": false,
+      "score": 0,
+      "signal": "0x843de082e2cfc16388fd101fdabf4b183d646544c795517af27654149cd49b83",
+      "tx": "0x1194121bae523b345ea00b21f935a8063d2f636012b685189d9a7fbb28d14031"
+    }
+  ],
+  "log": [
+    "sent 0.5 USDC to 3 fresh depositors; one of them is the desk",
+    "deposit  #0 0xa74E778bcbd7648934AFB2AF76b879c8C400EB60  tx 0x754510041a17b53590b95a470486865fab11d681a548722af73c934d64576513",
+    "deposit  #1 0x78Ff7107D38DB96c1bc5E884cbaA30512aB23cD4  tx 0x9d3a55e0cda6ee0466d55f19288e51ee845e5285002925e98f9c4612e94cd752",
+    "deposit  #2 0x5a0d6602a6346f3D6B153c24cF800Ca1834F8d8E  tx 0x612c41ec5a85e9adc2471cb3fa7ef3f23a36e3ab1907d5986e398d99c8dc31ae",
+    "approve  depositor 0xa74E778bcbd7648934AFB2AF76b879c8C400EB60  miner=731002 matched=false score=0  signal 0xa6bae33724e833827ed11af47f13611980d85bf20ab601e27996fb2641d928ed  0xb0d6a03ac7f8f4ea5760b70dfd15953a0800c50016d3a2b7de8b6cda2c58567b",
+    "approve  depositor 0x78Ff7107D38DB96c1bc5E884cbaA30512aB23cD4  miner=731002 matched=false score=0  signal 0x843de082e2cfc16388fd101fdabf4b183d646544c795517af27654149cd49b83  0x1194121bae523b345ea00b21f935a8063d2f636012b685189d9a7fbb28d14031",
+    "deposit-only: 2 approved this run; approved set now 21. The desk note is saved, unspent."
+  ]
+}

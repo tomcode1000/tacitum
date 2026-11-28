@@ -1,0 +1,20 @@
+{
+  "startedAt": "2026-11-23T14:07:49.001Z",
+  "pool": "0xff7b916dee345bcba14a732685e50a9dc82de309",
+  "minAgeH": 6,
+  "spend": {
+    "skipped": "no approved, unspent desk note in this pool: deposit first"
+  },
+  "deposit": {
+    "desk": "0xe566B3fB282EF823788963d2328824835A98A2f5",
+    "mintTx": "0x7c66ea80d89ee8577ad36f0fa413cfbb6f0a76ffb718d6c9f1ea37b1cd1bdcb7",
+    "depositTx": "0x8fa86f465d951bfae64f4ab983e7a2e035dab3e78c7199db40ea0c2b19a6df3d"
+  },
+  "screened": [
+    {
+      "verdict": "approve",
+      "miner": 731002
+    }
+  ],
+  "finishedAt": "2026-11-23T14:17:59.178Z"
+}

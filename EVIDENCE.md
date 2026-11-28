@@ -1,6 +1,6 @@
 # Evidence: a judge's guide
 
-Two minutes, five claims, and a way to check each one yourself without trusting us.
+Two minutes, a claim per section, and a way to check each one yourself without trusting us.
 
 **What Tacitum is:** the private, compliant buying layer for Telegraph. An agent or desk buys a counterparty check (sanctions, registry, filings, adverse media) hidden among matched decoys, paid by a one-time wallet funded from a sanctions-screened pool. Every answer keeps its Telegraph receipt, and a sealed record lets an auditor re-check all of it.
 
@@ -65,6 +65,26 @@ Everything below is on Sepolia testnet against Telegraph's public devnode.
 - **Blind test** on headlines never seen while tuning: precision 0.91, recall 0.71, F1 0.80. Rerun it with `node miner/eval/run.mjs`.
 - **Paid calls:** receipts are in `evidence/miner-paid-call-*.json`. For example, the [signal 0xdf10…8526](https://devnode.telegraphprotocol.com/engine/v1/signal/0xdf108a624160b162b559045c6ca2418012d93ae16b753bd30acf2c3f26808526).
 
+## Third entry: the pool-depth miner (Track 02)
+
+**Claim:** `tacitum-pool-depth` answers `LIQUIDITY_DEPTH_VERIFY_GENERAL`, the most-failed intent on the network (603 asks, 32% usable, 24–27 Nov 2026), for Solana pools no miner could read, and its figures match an independent indexer.
+
+**Check it yourself:**
+- **Registration:** id 7314403, registration 6222, [transaction](https://sepolia.etherscan.io/tx/0xb74e4b4114c77e44b2827e5a2cd1e69b1e309ba28403c7984953c987e29b6f55). The hosted [miner.yaml](https://depth.54-255-109-186.sslip.io/miner.yaml) hashes to the registered `0x62511ff7…9a43`.
+- **Before and after on Telegraph:** the BisonFi pool asked 216 times with no answer now has one: [$4,170,858](https://devnode.telegraphprotocol.com/engine/v1/signal/0x598da16ea5cbe6524374e38e222f2214fb67de5e8eeacc74e1df6f00aaf8a500). The router's own pick for the same pool answered [$0](https://devnode.telegraphprotocol.com/engine/v1/signal/0xe8945486aea958b1a3cb3fb6eee60bb058f3211099ce2a62ce9776e8708d3140). All three pools are in [depth-miner/README.md](depth-miner/README.md#on-telegraph-before-and-after-28-nov-2026).
+- **Accuracy:** on every Solana pool asked on the feed, 12 of 12 are within 2% of GeckoTerminal. On GeckoTerminal's own top 50 pools worth $1k or more, 50 of 50 are answered and 46 are within 10%. Both sets were frozen with a sha256 first. Re-run `node benchmarks/liquidity-depth/eval.mjs --reuse` (free). Write-up: [FINDINGS.md](benchmarks/liquidity-depth/FINDINGS.md).
+- **Try any pool:** https://tacitum.54-255-109-186.sslip.io/depth.html
+
+## Pre-trade check (Tacitum, using the pool-depth miner)
+
+**Claim:** `t.preTrade()` and the MCP tool `pre_trade_check` give a verdict before a Solana swap. They check pool depth and price impact at the trade size, plus sanctions on the counterparty wallet, and buy both among decoy pools and wallets.
+
+**Check it yourself:** [evidence/pretrade-2026-11-28.json](evidence/pretrade-2026-11-28.json).
+- Own wallet with a $25k trade gave **GO**: [depth](https://devnode.telegraphprotocol.com/engine/v1/signal/0xb2e214596c5459cba7aefc74788a68d40117ba1e89f5a502d13d89177a1cc6ac) and [sanctions](https://devnode.telegraphprotocol.com/engine/v1/signal/0x21f7e8161cd89d4131d6ffcb4e67c5bd800578d4c70381a4e452dff1e32a8956) receipts.
+- The OFAC-listed Lazarus Group wallet gave **STOP**: [sanctions receipt](https://devnode.telegraphprotocol.com/engine/v1/signal/0x2dffe122e800ed49c0166a5c2c2215db0df562708ea2cf42fa7595a7cbece18e).
+
+The first GO run returned CAUTION, because Telegraph hands the buyer only `liquidity_usd`. The fix reads the full answer from the public record, and the file says so.
+
 ## Tests
 
 `npm test` runs 90 tests, the same suite as CI ([summary](docs/assets/test-summary.json)). They cover:
@@ -75,11 +95,13 @@ Everything below is on Sepolia testnet against Telegraph's public devnode.
 - the watchlist monitor (verdicts, change detection, decoys bought but not reported)
 - the privacy tracer's scoring (the attacker that tries to link a payer to its deposit)
 - the adverse-media classifier
+- the pool-depth miner: the reserve rule, the Raydium and PumpSwap layouts, ratio pricing, every decline, the vault cache and the time budget
+- the pre-trade check: every verdict, the decoy mix, sanctions fallback and reading the full answer from the public record
 - the ScreenedPool contract on a local chain: gasless deposits, screener-only approval, refunds, reclaim after 24h, withdraw into escrow, double spend, unknown roots, bound recipients and the fee cap
 
 ## What is not proven yet
 
-- **No outside users.** Every request so far was paid by our own wallets. [evidence/miner-usage-2026-11-18.json](evidence/miner-usage-2026-11-18.json) counts them by payer.
-- **Timing leak, found by our own tracer.** On 23 Nov 2026 a trial payer was linked to its deposit because it spent the newest deposit in the pool. A deposit now needs 3 newer approved deposits before it can be spent. See [THREAT-MODEL.md](THREAT-MODEL.md) and [data/trials/](data/trials/).
+- **No outside users.** Every request so far was paid by our own wallets, for both miners. [evidence/miner-usage-2026-11-18.json](evidence/miner-usage-2026-11-18.json) counts them by payer. Telegraph's router does not yet pick `tacitum-pool-depth` by itself; agents reach it by naming it.
+- **Timing leak, found by our own tracer.** On 23 Nov 2026 a trial payer was linked to its deposit because it spent the newest deposit in the pool. A deposit now needs 3 newer approved deposits before it can be spent. Of the 4 spending trials so far, the tracer linked only that first one (summary: [data/trials/summary.json](data/trials/summary.json)). The latest, on 28 Nov, hid among 30 deposits with the tracer at chance. Four trials is a small sample. See [THREAT-MODEL.md](THREAT-MODEL.md).
 - **Self-seeded pool.** We made the deposits that hide the desk ourselves. A real anonymity set needs independent depositors.
 - **Testnet only.** It has not been audited. [THREAT-MODEL.md](THREAT-MODEL.md) lists what would have to change before mainnet.
