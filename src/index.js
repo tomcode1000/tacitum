@@ -58,7 +58,7 @@ export const POOL = JSON.parse(fs.readFileSync(new URL("../data/pool.json", impo
 // funder; using the funder itself would tie the withdraw back to the desk.
 // Spend caps are on by default: no single miner payment above maxPerPaymentUsd, and no more than
 // maxTotalUsd sent to one-time payers over the life of this instance. Raise them deliberately.
-export function tacitum({ funder, k = 4, maxPerPaymentUsd = 0.1, maxTotalUsd = 2, pool = null, log = () => {} } = {}) {
+export function tacitum({ funder, k: kDefault = 4, maxPerPaymentUsd = 0.1, maxTotalUsd = 2, pool = null, log = () => {} } = {}) {
   if (!funder?.address) throw new Error("tacitum({ funder }) needs a viem account that can pay");
   if (pool && (!pool.relayer?.address || pool.relayer.address.toLowerCase() === funder.address.toLowerCase())) {
     throw new Error("pool mode needs { relayer }: a separate wallet with Sepolia ETH and no link to the funder");
@@ -99,7 +99,10 @@ export function tacitum({ funder, k = 4, maxPerPaymentUsd = 0.1, maxTotalUsd = 2
     },
 
     // Counterparty assessment (sanctions, registry, filings, news) among k-1 matched decoys.
-    async assess(counterparty, { fundUsd = 0.1 * k } = {}) {
+    // k can be set per call; the spend cap stays the instance's, so it covers every call.
+    async assess(counterparty, { k: kCall, fundUsd } = {}) {
+      const k = kCall ?? kDefault;
+      fundUsd ??= 0.1 * k;
       const payer = await freshPayer(fundUsd, `assess k=${k}`);
       const run = await privateAssess(payer.client, counterparty, { k, notBefore: payer.fundedAt + FUNDING_SETTLE_MS });
       if (!run.costUsd) throw new Error("no call was paid; the node refused the one-time payer");
@@ -133,8 +136,8 @@ export function tacitum({ funder, k = 4, maxPerPaymentUsd = 0.1, maxTotalUsd = 2
     // every name among k-1 matched decoys, all shuffled into one batch from one fresh payer.
     async monitor(watchlist, { fundUsd } = {}) {
       if (!watchlist?.length) throw new Error("monitor() needs a watchlist: [{ name, jurisdiction }]");
-      const payer = await freshPayer(fundUsd ?? 0.01 * watchlist.length * k + 0.02, `monitor ${watchlist.length}`);
-      const run = await monitorRun(payer.client, watchlist, { k, notBefore: payer.fundedAt + FUNDING_SETTLE_MS });
+      const payer = await freshPayer(fundUsd ?? 0.01 * watchlist.length * kDefault + 0.02, `monitor ${watchlist.length}`);
+      const run = await monitorRun(payer.client, watchlist, { k: kDefault, notBefore: payer.fundedAt + FUNDING_SETTLE_MS });
       return { ...run, payer: payer.account.address, fundingTx: payer.fundingTx, viaPool: Boolean(payer.viaPool) };
     },
 

@@ -97,7 +97,7 @@ The first GO run returned CAUTION, because Telegraph hands the buyer only `liqui
 
 ## Tests
 
-`npm test` runs 96 tests, the same suite as CI ([summary](docs/assets/test-summary.json)). They cover:
+`npm test` runs 99 tests, the same suite as CI ([summary](docs/assets/test-summary.json)). They cover:
 - the withdraw circuit and Merkle tree
 - the audit envelope
 - the spend caps

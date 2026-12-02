@@ -4,18 +4,27 @@
 //   claude mcp add tacitum -e TACITUM_FUNDER_KEY=0x... -- npx -y github:tomcode1000/tacitum
 //
 // TACITUM_FUNDER_KEY is a Sepolia key holding test USDC and a little ETH. It only funds one-time
-// payers; it never pays a miner itself. Optional: TACITUM_HOME (state dir), RPC_URL, TELEGRAPH_NODE.
+// payers; it never pays a miner itself. Ethereum Sepolia (not Base Sepolia): it also needs a little Sepolia ETH.
+// The spend caps (TACITUM_MAX_PAYMENT_USD, TACITUM_MAX_TOTAL_USD) cover the whole session, every tool included.
+// Each tool call takes 2-8 minutes: raise your client's tool timeout (Claude Code: MCP_TOOL_TIMEOUT=600000).
+// Optional: TACITUM_HOME (state dir, default ~/.tacitum), RPC_URL, TELEGRAPH_NODE.
 // TACITUM_RELAYER_KEY switches assessments to pool funding (a separate wallet that sends the
 // withdraw). AUDITOR_PUBKEY seals every assessment for the auditor (P5).
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { privateKeyToAccount } from "viem/accounts";
 import { z } from "zod";
-import { tacitum, POOL } from "./index.js";
-import { HOME } from "./config.js";
-import { seal, auditRecord, fundingFor } from "./audit.js";
+
+// State (one-time payer keys included) lives in ~/.tacitum unless TACITUM_HOME says otherwise, never in
+// the folder the agent happens to run in, where the keys could end up committed to someone's repo.
+// Set before Tacitum's modules load, because config.js reads it once.
+process.env.TACITUM_HOME ||= path.join(os.homedir(), ".tacitum");
+const { tacitum, POOL } = await import("./index.js");
+const { HOME } = await import("./config.js");
+const { seal, auditRecord, fundingFor } = await import("./audit.js");
 
 const key = process.env.TACITUM_FUNDER_KEY;
 if (!/^0x[0-9a-fA-F]{64}$/.test(key || "")) {
@@ -64,7 +73,7 @@ server.registerTool(
     },
   },
   async ({ name, jurisdiction, k }) => {
-    const { memo, record } = await tacitum({ funder: privateKeyToAccount(key), k, pool, log, ...caps }).assess({ name, jurisdiction });
+    const { memo, record } = await t.assess({ name, jurisdiction }, { k });
     const kept = await keep(record, memo);
     return text(kept.memo);
   },

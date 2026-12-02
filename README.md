@@ -19,7 +19,7 @@ Tacitum is the dark pool for due diligence. Agents and desks buy counterparty ch
 ```bash
 git clone https://github.com/tomcode1000/tacitum && cd tacitum
 npm ci      # about a minute (Node 20+)
-npm test    # 96 tests pass in about 30 seconds, the same suite as CI
+npm test    # 99 tests pass in about 30 seconds, the same suite as CI
 ```
 
 | Claim | Proof |
@@ -48,7 +48,7 @@ Telegraph Hackathon Season II, three entries:
 | **Clean by construction** | Every pool depositor is sanctions-screened through Telegraph before their money can be spent; the receipt is on chain with the approval |
 | **Provable to anyone** | Every answer keeps its Telegraph receipt; 6 of 6 verified in the live run |
 | **Open to the auditor** | Each assessment is sealed to an auditor key; the auditor re-checks all 27 claims of the live run against public data |
-| **Tested** | 96 automated tests, run in CI on every push with CodeQL scanning: circuit, Merkle tree, audit envelope, spend caps, screening fallback, watchlist monitor, privacy tracer, headline classifier, the pool-depth miner (reserve rule, Raydium and PumpSwap layouts, declines, time budget), the pre-trade check (every verdict, decoy mix), the supplier check (every APPROVE / HOLD / REVIEW rule, the invoice match), and the pool contract on a local chain (deposits, screening, reclaim, withdraw, double spend, bound recipients) |
+| **Tested** | 99 automated tests, run in CI on every push with CodeQL scanning: circuit, Merkle tree, audit envelope, spend caps, screening fallback, watchlist monitor, privacy tracer, headline classifier, the pool-depth miner (reserve rule, Raydium and PumpSwap layouts, declines, time budget), the pre-trade check (every verdict, decoy mix), the supplier check (every APPROVE / HOLD / REVIEW rule, the invoice match), and the pool contract on a local chain (deposits, screening, reclaim, withdraw, double spend, bound recipients) |
 
 **Judges:** [EVIDENCE.md](EVIDENCE.md) is a two-minute path with a verify link for every claim. [THREAT-MODEL.md](THREAT-MODEL.md) covers who can learn what, and the mainnet checklist.
 
@@ -130,6 +130,8 @@ The supplier check is the Telegraph team's own Siemens payment-release example. 
 npm install github:tomcode1000/tacitum
 ```
 
+**Chain: Ethereum Sepolia, not Base Sepolia.** Telegraph's escrow lives there, so the funder needs a little Sepolia ETH as well as test USDC.
+
 You need a Sepolia key with some test USDC and a little ETH (`npm run wallet` in this repo makes one). It is only the **funder**: it pays into a fresh one-time wallet's Telegraph escrow, and that wallet buys the answers.
 
 ```js
@@ -167,6 +169,8 @@ State (caches, cover sets, one-time keys) goes to `./.tacitum`, or `TACITUM_HOME
 ```bash
 claude mcp add tacitum -e TACITUM_FUNDER_KEY=0x... -- npx -y github:tomcode1000/tacitum
 ```
+
+Each tool call takes 2–8 minutes (the node needs about two minutes to see a new payer's escrow). Raise your client's tool timeout: in Claude Code, set `MCP_TOOL_TIMEOUT=600000`. State, including the one-time payer keys, goes to `~/.tacitum` (or `TACITUM_HOME`), never into the project you run the agent in. The spend caps cover the whole session, across every tool.
 
 Tools: `private_assess` (name, jurisdiction, k) returns the memo; `private_ask` (intent, params, decoys, minerId) returns only the real answer; `pre_trade_check` (pool, sizeUsd, counterparty, maxImpactPct) returns GO, CAUTION, HOLD or STOP for a Solana swap: pool depth and price impact from `tacitum-pool-depth` plus sanctions on the counterparty, bought among decoy pools and wallets; `supplier_check` (legalName, jurisdiction, lei, website, invoice, po, acceptance) returns APPROVE, HOLD or REVIEW before an invoice is paid; `pool_deposit` and `pool_status` manage the screened pool. Set `TACITUM_RELAYER_KEY` to fund payers from the pool, `AUDITOR_PUBKEY` to seal every record for an auditor, and `TACITUM_MAX_PAYMENT_USD` / `TACITUM_MAX_TOTAL_USD` to change the spend caps.
 
