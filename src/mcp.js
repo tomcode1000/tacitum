@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Tacitum MCP server: lets an agent buy Telegraph answers privately, as tools.
 //
-//   claude mcp add tacitum -e TACITUM_FUNDER_KEY=0x... -- npx -y tacitum-mcp
+//   claude mcp add tacitum -e TACITUM_FUNDER_KEY=0x... -- npx -y github:tomcode1000/tacitum
 //
 // TACITUM_FUNDER_KEY is a Sepolia key holding test USDC and a little ETH. It only funds one-time
 // payers; it never pays a miner itself. Optional: TACITUM_HOME (state dir), RPC_URL, TELEGRAPH_NODE.

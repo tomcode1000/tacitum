@@ -6,6 +6,8 @@ Two minutes, a claim per section, and a way to check each one yourself without t
 
 Everything below is on Sepolia testnet against Telegraph's public devnode.
 
+Receipt links open Telegraph's public signal record for that answer. If the devnode is slow or down, the same answers and their signal hashes are saved in [assessments/](assessments/) and [evidence/](evidence/), and every payment and pool transaction can be checked on Sepolia Etherscan.
+
 ## The two-minute path
 
 1. Read the table at the top of the [README](README.md).

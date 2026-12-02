@@ -55,7 +55,7 @@
 cd tacitum
 npm install
 cp .env.example .env
-npm test            <span class="c-com"># circuit and Merkle tree tests, about 15 seconds</span></code></pre>
+npm test            <span class="c-com"># 96 tests, no wallet or money needed</span></code></pre>
 
         <h2 id="configure">Configure</h2>
         <p>All settings live in <code>.env</code>. Only use a fresh, testnet-only key.</p>
@@ -116,7 +116,7 @@ npm run pool:screen -- --watch</code></pre>
         <p>Without <code>pool</code>, payers are funded straight from the funder. In pool mode the library refuses to use the funder as relayer, because that would link the withdraw to the desk.</p>
 
         <h2 id="mcp">MCP server</h2>
-<pre><code>claude mcp add tacitum -e TACITUM_FUNDER_KEY=0x... -- npx -y tacitum-mcp</code></pre>
+<pre><code>claude mcp add tacitum -e TACITUM_FUNDER_KEY=0x... -- npx -y github:tomcode1000/tacitum</code></pre>
         <table class="table"><thead><tr><th>Tool</th><th>What it does</th></tr></thead><tbody>
           <tr><td><code>private_assess</code></td><td>Full counterparty assessment among matched decoys; returns the memo.</td></tr>
           <tr><td><code>private_ask</code></td><td>Any Telegraph intent from a one-time wallet, mixed with decoys you supply.</td></tr>

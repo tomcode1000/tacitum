@@ -34,7 +34,7 @@ The institutional workflow, first without privacy, so we have the baseline.
 - [x] Attacker: a classifier that tries to pick the real question out of the feed
 - [x] Privacy score: attacker success rate against the ideal 1/k, published per run
 - [x] Filer matching: one survey of 117 well-known names' filings answers (data/filers.json) from a separate wallet; decoys match the target's filer status and filing volume
-- [x] Decoy reuse across runs: confirmed on saved v4 runs (a "rarest name" attacker got 0.40 on the 5 runs that shared filer decoys, chance 0.25). Fix: fixed, shared cover sets (`data/cover-sets.json`, `scripts/filer-covers.mjs`); the 16 SEC filers are partitioned into 4 groups, so a group looks the same whichever member was wanted. The experiment now scores the cross-run attacker too (fd0d499)
+- [x] Decoy reuse across runs: confirmed on saved v4 runs (a "rarest name" attacker got 0.40 on the 5 runs that shared filer decoys, chance 0.25). Fix: fixed, shared cover sets (`data/cover-sets.json`, `scripts/filer-covers.mjs`); the 16 SEC filers are partitioned into 4 groups, so a group looks the same whichever member was wanted. The experiment now scores the cross-run attacker too (9b8c6a3)
 - [x] v5 privacy experiment (13 Nov): 16 fresh live runs on the re-probed miners with cover sets, $3.45. first 0.25, famous 0.26, format 0.20, learned 0.25, rarest (cross-run) 0.25; interval 0.10–0.49. Archive: data/runs-v5, data/privacy-results-v5.json
 - [ ] More runs to narrow the interval (16 runs cannot rule out an attacker up to 0.49)
 - [ ] Bigger filer pool (US-listed names): only 16 famous UK filers exist, so filer decoys sit up to 0.94 apart on fame plus filings
@@ -59,7 +59,7 @@ v3 and v4 redo only the famous runs whose decoy rule changed; the obscure runs c
 - [x] Gotcha: a payer called seconds after funding is seen as empty until epoch close; `private` waits 2 min after funding and stops at the first refusal
 - [x] Private mode v0: decoys plus a fresh payer wallet per assessment (funding still linkable, stated plainly). `npm run private -- "<name>" GB [k]`: the desk funds a one-time wallet's Telegraph escrow with `depositUSDCFor`, so the payer never holds ETH or sends a transaction; memo states the funding link (src/payers.js)
 - [ ] Post progress to the Telegraph mod and on X (drafts with v5 numbers in `evidence/milestone-drafts.md`; send 14 Nov)
-- [ ] Push fd0d499 and later commits to the private repo
+- [ ] Push 9b8c6a3 and later commits to the private repo
 - [ ] Decide on Track 1: if a check had no good miner in P1, build that miner (decision gate, 10 Nov)
 
 ### P4: Screened funding pool (14–21 Nov)
@@ -81,7 +81,7 @@ v3 and v4 redo only the famous runs whose decoy rule changed; the obscure runs c
 - [ ] Stretch: proof of total spend without revealing the questions
 
 ### P6: Adoption and demo (25–28 Nov)
-- [x] `tacitum` library (fd0d499): `tacitum({ funder }).assess(...)` and `.ask(intent, params, { decoys })`; state in `.tacitum/`, 21 kB pack, no keys or .env
+- [x] `tacitum` library (9b8c6a3): `tacitum({ funder }).assess(...)` and `.ask(intent, params, { decoys })`; state in `.tacitum/`, 21 kB pack, no keys or .env
 - [x] MCP server `tacitum-mcp` with `private_assess` and `private_ask` (starts and lists tools; no paid call through it yet)
 - [ ] Paid call through the MCP server
 - [ ] Publish to npm as `tacitum` (needs user npm login; target 16 Nov so other teams get two weeks), or make the repo public early: user to decide

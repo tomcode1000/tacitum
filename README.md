@@ -12,7 +12,32 @@
 
 Tacitum is the dark pool for due diligence. Agents and desks buy counterparty checks hidden among decoys, paid from a sanctions-screened pool, with every answer receipted on Telegraph and a sealed record that only the auditor's key can open.
 
-Telegraph Hackathon Season II, two entries:
+## For judges
+
+**Check it in two minutes. No wallet, keys or money needed:**
+
+```bash
+git clone https://github.com/tomcode1000/tacitum && cd tacitum
+npm ci      # about a minute (Node 20+)
+npm test    # 96 tests pass in about 30 seconds, the same suite as CI
+```
+
+| Claim | Proof |
+|---|---|
+| Every answer is a real, paid Telegraph answer with a receipt | [EVIDENCE §1](EVIDENCE.md#1-every-answer-is-a-real-paid-telegraph-answer) |
+| The desk's wallet never touches the purchase | [EVIDENCE §2](EVIDENCE.md#2-the-desks-wallet-never-touches-the-purchase) |
+| Every pool depositor is sanctions-screened through Telegraph first | [EVIDENCE §3](EVIDENCE.md#3-every-depositor-is-screened-through-telegraph-first) |
+| The market can't tell who was screened (best attacker 0.31 vs a blind 0.25, 32 live runs) | [EVIDENCE §4](EVIDENCE.md#4-the-market-cannot-tell-who-was-screened) |
+| An auditor can re-check every claim, and nobody else can | [EVIDENCE §5](EVIDENCE.md#5-an-auditor-can-re-check-everything-and-nobody-else-can) |
+| Supplier check: APPROVE with receipts where the open web stops at REVIEW | [EVIDENCE](EVIDENCE.md#supplier-check-before-payment-tacitum) |
+| Pre-trade check: GO on a clean wallet, STOP on an OFAC-listed one | [EVIDENCE](EVIDENCE.md#pre-trade-check-tacitum-using-the-pool-depth-miner) |
+| Adverse-media miner, active on Anjoman | [EVIDENCE](EVIDENCE.md#second-entry-the-adverse-media-miner-track-02) |
+| Pool-depth miner: 12 of 12 within 2% of GeckoTerminal | [EVIDENCE](EVIDENCE.md#third-entry-the-pool-depth-miner-track-02) |
+| What is **not** proven yet | [EVIDENCE](EVIDENCE.md#what-is-not-proven-yet) |
+
+Live site: https://tacitum.54-255-109-186.sslip.io. Everything runs on Sepolia testnet against Telegraph's public devnode. The paid runs need a funded testnet wallet (see [Run](#run-this-repo)); the tests and the saved records do not.
+
+Telegraph Hackathon Season II, three entries:
 - **Track 01, Apps & Agents** (Mission 03, Institutional Markets): Tacitum itself, this README.
 - **Track 02, Miners / Providers**: the `tacitum-adverse-media` miner, [active on Anjoman](https://anjoman.ai/dashboard/explore/miners/tacitum-adverse-media); see [miner/README.md](miner/README.md). Blind-test precision 0.91, recall 0.71.
 - **Track 02, Miners / Providers**: the `tacitum-pool-depth` miner for `LIQUIDITY_DEPTH_VERIFY_GENERAL`, the most-failed intent on the network (603 asks, 32% usable). It reads Solana pools no miner could, covering 230 of the 402 asks that had never been answered, and declines with a reason where reserves can't be attributed. 12 of 12 within 2% of GeckoTerminal; see [depth-miner/README.md](depth-miner/README.md).
