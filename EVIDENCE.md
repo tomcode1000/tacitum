@@ -59,6 +59,14 @@ Everything below is on Sepolia testnet against Telegraph's public devnode.
 - The command is `node scripts/audit.mjs open <record> --verify`.
 - The agent's sanitized transcript is in [evidence/agent-run-2026-11-15-tesco-plc.jsonl](evidence/agent-run-2026-11-15-tesco-plc.jsonl).
 
+## Supplier check before payment (Tacitum)
+
+**Claim:** `t.supplierCheck()` and the MCP tool `supplier_check` check a supplier before an invoice is paid, bought privately like every Tacitum check. This is the Telegraph team's Siemens example, run by the same agent twice:
+- **With Telegraph:** APPROVE on the clean invoice, HOLD on the mismatch. Every fact comes from 2+ miners with receipts.
+- **Without Telegraph:** REVIEW on the clean invoice, because a sanctions API needed a key and no live TLS check was possible. HOLD on the mismatch.
+
+Run directly, 5 of 5 cases were decided as expected. See [docs/supplier-with-without-telegraph.md](docs/supplier-with-without-telegraph.md).
+
 ## Second entry: the adverse-media miner (Track 02)
 
 - **Listing:** [active on Anjoman](https://anjoman.ai/dashboard/explore/miners/tacitum-adverse-media), id 7314402, registration 5307.
@@ -87,7 +95,7 @@ The first GO run returned CAUTION, because Telegraph hands the buyer only `liqui
 
 ## Tests
 
-`npm test` runs 90 tests, the same suite as CI ([summary](docs/assets/test-summary.json)). They cover:
+`npm test` runs 96 tests, the same suite as CI ([summary](docs/assets/test-summary.json)). They cover:
 - the withdraw circuit and Merkle tree
 - the audit envelope
 - the spend caps
@@ -96,6 +104,7 @@ The first GO run returned CAUTION, because Telegraph hands the buyer only `liqui
 - the privacy tracer's scoring (the attacker that tries to link a payer to its deposit)
 - the adverse-media classifier
 - the pool-depth miner: the reserve rule, the Raydium and PumpSwap layouts, ratio pricing, every decline, the vault cache and the time budget
+- the supplier check: APPROVE only when every check passed and the documents agree, HOLD on a failed check or mismatch, REVIEW on a missing check
 - the pre-trade check: every verdict, the decoy mix, sanctions fallback and reading the full answer from the public record
 - the ScreenedPool contract on a local chain: gasless deposits, screener-only approval, refunds, reclaim after 24h, withdraw into escrow, double spend, unknown roots, bound recipients and the fee cap
 

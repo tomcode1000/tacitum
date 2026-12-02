@@ -23,7 +23,7 @@ Telegraph Hackathon Season II, two entries:
 | **Clean by construction** | Every pool depositor is sanctions-screened through Telegraph before their money can be spent; the receipt is on chain with the approval |
 | **Provable to anyone** | Every answer keeps its Telegraph receipt; 6 of 6 verified in the live run |
 | **Open to the auditor** | Each assessment is sealed to an auditor key; the auditor re-checks all 27 claims of the live run against public data |
-| **Tested** | 90 automated tests, run in CI on every push with CodeQL scanning: circuit, Merkle tree, audit envelope, spend caps, screening fallback, watchlist monitor, privacy tracer, headline classifier, the pool-depth miner (reserve rule, Raydium and PumpSwap layouts, declines, time budget), the pre-trade check (every verdict, decoy mix), and the pool contract on a local chain (deposits, screening, reclaim, withdraw, double spend, bound recipients) |
+| **Tested** | 96 automated tests, run in CI on every push with CodeQL scanning: circuit, Merkle tree, audit envelope, spend caps, screening fallback, watchlist monitor, privacy tracer, headline classifier, the pool-depth miner (reserve rule, Raydium and PumpSwap layouts, declines, time budget), the pre-trade check (every verdict, decoy mix), the supplier check (every APPROVE / HOLD / REVIEW rule, the invoice match), and the pool contract on a local chain (deposits, screening, reclaim, withdraw, double spend, bound recipients) |
 
 **Judges:** [EVIDENCE.md](EVIDENCE.md) is a two-minute path with a verify link for every claim. [THREAT-MODEL.md](THREAT-MODEL.md) covers who can learn what, and the mainnet checklist.
 
@@ -74,6 +74,18 @@ An agent assesses a counterparty (sanctions, company registry, on-chain activity
 - **measures the privacy**: an attacker model is run against our own traffic and its success rate is published
 
 It is a layer on top of Telegraph. Every answer is still bought from Telegraph miners.
+
+### Three checks on the same private layer
+
+Each check is a library method and an MCP tool. Each buys its answers from a one-time wallet, among decoys, with a receipt behind every fact.
+
+| Check | Call | Answers | Evidence |
+|---|---|---|---|
+| **Counterparty assessment** | `t.assess()` / `private_assess` | Sanctions, registry, on-chain activity, filings and adverse media on a company or wallet; a sealed memo | [EVIDENCE.md](EVIDENCE.md) |
+| **Pre-trade check** | `t.preTrade()` / `pre_trade_check` | Before a Solana swap: pool depth and price impact at your size, plus sanctions on the counterparty. GO, CAUTION, HOLD or STOP | [evidence/pretrade-2026-11-28.json](evidence/pretrade-2026-11-28.json) |
+| **Supplier check** | `t.supplierCheck()` / `supplier_check` | Before an invoice is paid: legal identity (two registries), sanctions (three screens), the website's TLS certificate and URL safety, a sourced FX rate, and the invoice / PO / goods-received match. APPROVE, HOLD or REVIEW; never moves money | [docs/supplier-with-without-telegraph.md](docs/supplier-with-without-telegraph.md) |
+
+The supplier check is the Telegraph team's own Siemens payment-release example. Run by the same agent with and without Telegraph, it could APPROVE with a receipt for every check; on the open web the agent had to stop at REVIEW (the sanctions API wanted a key, no live TLS check, the ECB rate service was down). 5 of 5 test cases were decided as expected. It does not yet check that the invoice's bank account belongs to the supplier.
 
 ## Status
 
@@ -131,7 +143,7 @@ State (caches, cover sets, one-time keys) goes to `./.tacitum`, or `TACITUM_HOME
 claude mcp add tacitum -e TACITUM_FUNDER_KEY=0x... -- npx -y github:tomcode1000/tacitum
 ```
 
-Tools: `private_assess` (name, jurisdiction, k) returns the memo; `private_ask` (intent, params, decoys, minerId) returns only the real answer; `pre_trade_check` (pool, sizeUsd, counterparty, maxImpactPct) returns GO, CAUTION, HOLD or STOP for a Solana swap: pool depth and price impact from `tacitum-pool-depth` plus sanctions on the counterparty, bought among decoy pools and wallets; `pool_deposit` and `pool_status` manage the screened pool. Set `TACITUM_RELAYER_KEY` to fund payers from the pool, `AUDITOR_PUBKEY` to seal every record for an auditor, and `TACITUM_MAX_PAYMENT_USD` / `TACITUM_MAX_TOTAL_USD` to change the spend caps.
+Tools: `private_assess` (name, jurisdiction, k) returns the memo; `private_ask` (intent, params, decoys, minerId) returns only the real answer; `pre_trade_check` (pool, sizeUsd, counterparty, maxImpactPct) returns GO, CAUTION, HOLD or STOP for a Solana swap: pool depth and price impact from `tacitum-pool-depth` plus sanctions on the counterparty, bought among decoy pools and wallets; `supplier_check` (legalName, jurisdiction, lei, website, invoice, po, acceptance) returns APPROVE, HOLD or REVIEW before an invoice is paid; `pool_deposit` and `pool_status` manage the screened pool. Set `TACITUM_RELAYER_KEY` to fund payers from the pool, `AUDITOR_PUBKEY` to seal every record for an auditor, and `TACITUM_MAX_PAYMENT_USD` / `TACITUM_MAX_TOTAL_USD` to change the spend caps.
 
 ### What it hides, and what it does not
 
