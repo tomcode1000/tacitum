@@ -1,0 +1,117 @@
+{
+ "at": "2026-12-02T18:55:40.048Z",
+ "app": "https://delayclaim.onrender.com (live mode, paid by the app demo wallet)",
+ "request": {
+  "flight": "BA117",
+  "from": "LHR",
+  "to": "JFK",
+  "date": "2026-12-02"
+ },
+ "purchases": [
+  {
+   "provider": "ChainSight — Universal Intelligence & Data Oracle",
+   "miner_id": "6204",
+   "rank": 1,
+   "result": {
+    "route_or_flight": "London‑Heathrow to New York‑JFK",
+    "disrupted": false,
+    "status": "On time",
+    "delay_minutes": null,
+    "reason": "No reported weather, air traffic, or operational issues affecting the London‑Heathrow to New York‑JFK route today."
+   },
+   "signal_hash": "0x8521ce81b910b1c902bb2ab85015764d34857fb3dcd2169ea2fac23c19e19766"
+  },
+  {
+   "provider": "FAA Travel Status with Typed Mapping",
+   "miner_id": "5044",
+   "rank": 4,
+   "result": {
+    "route_or_flight": "BA117 LHR-JFK on 2026-12-02",
+    "disrupted": null,
+    "status": "Unknown",
+    "delay_minutes": null,
+    "reason": null
+   },
+   "signal_hash": "0xd832ea716b10ed32a9bc91173da75d4122aa6cd0021f156b6137f097fe8eb866"
+  },
+  {
+   "provider": "TxLens",
+   "miner_id": "6121",
+   "rank": 3,
+   "result": {
+    "route_or_flight": null,
+    "disrupted": false,
+    "status": "ok",
+    "delay_minutes": null,
+    "reason": "Flight BA117 (British Airways) is listed in the route database as London (LHR) to New York (JFK). No live aircraft is transmitting the callsign BAW117 right now, so the flight is not in the air at this moment: it has not departed yet, has already landed, or is not operating today. Delays, cancellations and gate changes are published only by the airline and the airport boards; no free public feed carries them, so none is reported here. Normal operations. No ground stop, ground delay program, arrival or departure delay, or closure is reported for JFK in the FAA National Airspace System status. LHR is outside the US and not covered by this feed. FAA status updated Wed Dec 2 18:53:04 2026 GMT."
+   },
+   "signal_hash": "0xa5364dbb49176ad4017367f258bee621066739585fb6c0abdf0d32a6c2748600"
+  },
+  {
+   "provider": "PREFLIGHT Infrastructure Signals",
+   "miner_id": "6255",
+   "rank": 2,
+   "result": {
+    "route_or_flight": "BA117 LHR-JFK on 2026-12-02",
+    "disrupted": false,
+    "status": "No disruption reported",
+    "delay_minutes": 0,
+    "reason": "adsbdb lists BA117 on the LHR–JFK route, and it is not airborne right now on adsb.lol. JFK shows no FAA-reported ground stop, delay or closure; LHR is outside the FAA feed; current METAR: EGLL IFR (EGLL 021820Z AUTO 02009KT 340V060 5000 -RADZ OVC008/// //////TCU 09/09). No weather that typically disrupts flights is reported there. Airline-side, air-traffic or strike delays would not show in these sources."
+   },
+   "signal_hash": "0x5f4434e1f02b57c020758766e4270f214dadb01d3e45b361cdec98fea9aafcfe"
+  }
+ ],
+ "consensus": {
+  "type": "consensus",
+  "verdict": {
+   "disrupted": false,
+   "status": "on time",
+   "delay_minutes": 0,
+   "reason": "no reported weather, air traffic, or operational issues affecting the london‑heathrow to new york‑jfk route today."
+  },
+  "strength": "weak",
+  "votes": [
+   "no",
+   "inconclusive",
+   "inconclusive",
+   "unusable"
+  ],
+  "inconclusive": 2,
+  "sources": 1,
+  "agreeing": 1,
+  "agreement": 100,
+  "delay_spread_minutes": 0,
+  "notes": [
+   "2 answer(s) were inconclusive: the provider said it could not see this flight's real status.",
+   "1 answer(s) were unusable and ignored."
+  ],
+  "explanation": "1 of 1 independent providers agree: not disrupted."
+ },
+ "assessment": {
+  "type": "assessment",
+  "eligible": false,
+  "decision": "no_disruption",
+  "explanation": "The verified report says the flight was not disrupted.",
+  "regime": "UK",
+  "distance_km": 5540,
+  "caveats": []
+ },
+ "readiness": {
+  "type": "readiness",
+  "ready": false,
+  "blockers": [
+   "No eligible claim was found.",
+   "Only 1 usable source agrees. At least 2 independent providers must agree before a claim is sent."
+  ],
+  "confirmations": [
+   "I was booked on this flight and checked in on time."
+  ]
+ },
+ "done": {
+  "type": "done",
+  "spent": 0.04,
+  "budget": 0.1,
+  "purchases": 4,
+  "simulated": false
+ }
+}
