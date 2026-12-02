@@ -1,0 +1,106 @@
+{
+ "at": "2026-12-02T18:44:58.383Z",
+ "intent": "TRAVEL_DISRUPTION_GENERAL",
+ "real": {
+  "route_or_flight": "BA117 LHR-JFK on 2026-12-02"
+ },
+ "decoys": [
+  {
+   "route_or_flight": "LH400 FRA-JFK on 2026-12-02"
+  },
+  {
+   "route_or_flight": "AF6 CDG-JFK on 2026-12-02"
+  },
+  {
+   "route_or_flight": "KL641 AMS-JFK on 2026-12-02"
+  }
+ ],
+ "runs": [
+  {
+   "minerId": 6204,
+   "name": "ChainSight",
+   "payer": "0xddB78728a2380F8F7aBB5943500eDF9a690d04c5",
+   "fundingTx": "0x31a42fd1f4d239ee305902601846346d00e1f67b44a57c99f5662340f5948222",
+   "status": 200,
+   "real": {
+    "params": {
+     "route_or_flight": "BA117 LHR-JFK on 2026-12-02"
+    },
+    "result": {
+     "route_or_flight": null,
+     "disrupted": false,
+     "status": "On time",
+     "delay_minutes": null,
+     "reason": null
+    },
+    "signal": "0xf3fb114e1a5db60eb08c8d1d82cba9246f530a6b45101a61815a87c436aac3ec"
+   },
+   "decoys": [
+    {
+     "params": {
+      "route_or_flight": "LH400 FRA-JFK on 2026-12-02"
+     },
+     "status": 200,
+     "signal": "0x232a863c057c52f88fadc40c1da90a99a1220a9d40b34e8567343d265a93aca1"
+    },
+    {
+     "params": {
+      "route_or_flight": "AF6 CDG-JFK on 2026-12-02"
+     },
+     "status": 200,
+     "signal": "0x70fb2d252ef20841719837ce7be3206f0192bbe2cdf23ec38a6e9c1b513efba5"
+    },
+    {
+     "params": {
+      "route_or_flight": "KL641 AMS-JFK on 2026-12-02"
+     },
+     "status": 200,
+     "signal": "0x7705f98b6e630703f8a4fe54178251cc1d04e9cd15df3bc691108c1555eb5609"
+    }
+   ]
+  },
+  {
+   "minerId": 6121,
+   "name": "TxLens",
+   "payer": "0x02a354A6c28aA4af07c9eCADf9683EEEf89D40E8",
+   "fundingTx": "0xb2a8abb78a6cc178e91f043e078767211510aa3dc621e37fd68a744d69725c71",
+   "status": 200,
+   "real": {
+    "params": {
+     "route_or_flight": "BA117 LHR-JFK on 2026-12-02"
+    },
+    "result": {
+     "route_or_flight": null,
+     "disrupted": false,
+     "status": "ok",
+     "delay_minutes": null,
+     "reason": "Flight BA117 (British Airways) is listed in the route database as London (LHR) to New York (JFK). No live aircraft is transmitting the callsign BAW117 right now, so the flight is not in the air at this moment: it has not departed yet, has already landed, or is not operating today. Delays, cancellations and gate changes are published only by the airline and the airport boards; no free public feed carries them, so none is reported here. Normal operations. No ground stop, ground delay program, arrival or departure delay, or closure is reported for JFK in the FAA National Airspace System status. LHR is outside the US and not covered by this feed. FAA status updated Wed Dec 2 18:42:21 2026 GMT."
+    },
+    "signal": "0x38b7041b306ffdf5e318342e83d568539914bc13e42ab468b30fbe54f1909619"
+   },
+   "decoys": [
+    {
+     "params": {
+      "route_or_flight": "LH400 FRA-JFK on 2026-12-02"
+     },
+     "status": 200,
+     "signal": "0x7ec73654916b0f8e073dcbd5ac6d0f3d7e196bf27f13536e4d4bcb7481d9aff9"
+    },
+    {
+     "params": {
+      "route_or_flight": "KL641 AMS-JFK on 2026-12-02"
+     },
+     "status": 200,
+     "signal": "0xe0db1ec9a6217a55204b37130f44eb71b677c27796b2f1ccbadc9851fba2eb8c"
+    },
+    {
+     "params": {
+      "route_or_flight": "AF6 CDG-JFK on 2026-12-02"
+     },
+     "status": 200,
+     "signal": "0x161b372230ac34256399de9a4ae3da5a2bcc193de25fff87dedf41984fbdd1a9"
+    }
+   ]
+  }
+ ]
+}
