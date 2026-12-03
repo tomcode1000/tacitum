@@ -10,3 +10,16 @@ keys/
 web/img/src/
 cache/
 artifacts/
+# local state written when TACITUM_HOME pointed at data/ (copies of committed records)
+data/assessments/
+# demo video: generated media stays local (rebuild: video/make-vo.mjs, make_music.py, capture_shots.py, build_film.mjs)
+video/*.mp4
+video/vo/
+video/film/assets/
+video/film/.hyperframes/
+video/film/node_modules/
+video/film/renders/
+video/film/.thumbnails/
+video/film/.waveform-cache/
+video/film/AGENTS.md
+video/film/CLAUDE.md

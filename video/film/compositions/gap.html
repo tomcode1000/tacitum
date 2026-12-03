@@ -1,0 +1,61 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0A0C10;color:#ECEFF4;font-family:Inter,sans-serif;font-variant-numeric:tabular-nums}
+.paper{position:absolute;inset:0;background:#0A0C10;background-image:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22240%22%20height%3D%22240%22%3E%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.9%22%20numOctaves%3D%222%22%20seed%3D%227%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%201%20%200%200%200%200%201%20%200%200%200%200%201%20%200%200%200%200.05%200%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22240%22%20height%3D%22240%22%20filter%3D%22url(%23n)%22%2F%3E%3C%2Fsvg%3E")}
+.stage{position:absolute;inset:0}
+.line{position:absolute;top:0;bottom:0;left:0;width:2px;background:#D9B36C}
+.mono{font-family:"JetBrains Mono",monospace}
+.disp{font-family:Inter,sans-serif;font-weight:700;letter-spacing:-0.035em;line-height:1.02}
+.ink2{color:#AEB6C4}.ink3{color:#7D8796}.brass{color:#D9B36C}.clear{color:#349A78}.flag{color:#D64B55}
+.row{position:absolute;left:120px;right:120px;height:64px;display:flex;align-items:center;gap:28px;border-bottom:1px solid #232A36;font-family:"JetBrains Mono",monospace;font-size:28px;white-space:nowrap}
+.row .t{color:#7D8796;width:140px;flex:none}.row .i{color:#AEB6C4;width:470px;flex:none;overflow:hidden}.row .p{flex:1;color:#ECEFF4;overflow:hidden}.row .w{color:#7D8796;width:230px;flex:none;text-align:right}
+.panel{position:absolute;background:#141821;border:1px solid #232A36;border-radius:14px;overflow:hidden}
+.sheet{position:absolute;left:100px;top:64px;width:1720px;height:952px;overflow:hidden;border-radius:14px;border:1px solid #2E3644;background:#0F1218}
+.sheet .in{position:absolute;left:0;top:0;width:1920px;height:1400px;transform-origin:0 0}
+.sheet img{position:absolute;left:0;top:0;width:1920px;height:1400px}
+.hl{position:absolute;border:3px solid #D9B36C;border-radius:10px}
+.cap{position:absolute;font-family:Inter,sans-serif;font-weight:700;letter-spacing:-0.02em;font-size:40px;color:#ECEFF4}
+.chip{display:inline-block;padding:10px 18px;border:2px solid currentColor;border-radius:8px;font-family:"JetBrains Mono",monospace;font-size:28px}
+</style>
+  <div id="root" data-composition-id="gap" data-width="1920" data-height="1080">
+    <div id="gap-stage" class="stage"><div class="paper"></div><div id="gap-cam" class="stage"><div class="mono ink3" style="position:absolute;left:120px;top:100px;font-size:28px">usable answers by intent · 10,000 Telegraph requests · 24–27 Nov · intents with 100+ asks</div>
+    <div id="gp-r0" style="position:absolute;left:120px;top:170px;width:1680px;height:56px;opacity:0">
+      <div class="mono " style="position:absolute;left:0;top:12px;font-size:28px;width:520px">LIQUIDITY_DEPTH_VERIFY</div>
+      <div id="gp-b0" style="position:absolute;left:540px;top:8px;height:40px;width:320px;background:#D64B55;border-radius:3px;transform-origin:0 50%"></div>
+      <div class="mono flag" style="position:absolute;left:880px;top:12px;font-size:28px">32% · 603 asks</div></div><div id="gp-r1" style="position:absolute;left:120px;top:244px;width:1680px;height:56px;opacity:0">
+      <div class="mono ink2" style="position:absolute;left:0;top:12px;font-size:28px;width:520px">EVENT_OUTCOME_RESOLUTION</div>
+      <div id="gp-b1" style="position:absolute;left:540px;top:8px;height:40px;width:660px;background:#2E3644;border-radius:3px;transform-origin:0 50%"></div>
+      <div class="mono ink3" style="position:absolute;left:1220px;top:12px;font-size:28px">66% · 106 asks</div></div><div id="gp-r2" style="position:absolute;left:120px;top:318px;width:1680px;height:56px;opacity:0">
+      <div class="mono ink2" style="position:absolute;left:0;top:12px;font-size:28px;width:520px">SANCTIONS_SCREENING_MATCH</div>
+      <div id="gp-b2" style="position:absolute;left:540px;top:8px;height:40px;width:780px;background:#2E3644;border-radius:3px;transform-origin:0 50%"></div>
+      <div class="mono ink3" style="position:absolute;left:1340px;top:12px;font-size:28px">78% · 1,850 asks</div></div><div id="gp-r3" style="position:absolute;left:120px;top:392px;width:1680px;height:56px;opacity:0">
+      <div class="mono ink2" style="position:absolute;left:0;top:12px;font-size:28px;width:520px">CORPORATE_REGISTRY_LOOKUP</div>
+      <div id="gp-b3" style="position:absolute;left:540px;top:8px;height:40px;width:820px;background:#2E3644;border-radius:3px;transform-origin:0 50%"></div>
+      <div class="mono ink3" style="position:absolute;left:1380px;top:12px;font-size:28px">82% · 243 asks</div></div><div id="gp-r4" style="position:absolute;left:120px;top:466px;width:1680px;height:56px;opacity:0">
+      <div class="mono ink2" style="position:absolute;left:0;top:12px;font-size:28px;width:520px">SECURITY_REVIEW</div>
+      <div id="gp-b4" style="position:absolute;left:540px;top:8px;height:40px;width:830px;background:#2E3644;border-radius:3px;transform-origin:0 50%"></div>
+      <div class="mono ink3" style="position:absolute;left:1390px;top:12px;font-size:28px">83% · 609 asks</div></div><div id="gp-r5" style="position:absolute;left:120px;top:540px;width:1680px;height:56px;opacity:0">
+      <div class="mono ink2" style="position:absolute;left:0;top:12px;font-size:28px;width:520px">VULNERABILITY_TRIAGE</div>
+      <div id="gp-b5" style="position:absolute;left:540px;top:8px;height:40px;width:840px;background:#2E3644;border-radius:3px;transform-origin:0 50%"></div>
+      <div class="mono ink3" style="position:absolute;left:1400px;top:12px;font-size:28px">84% · 105 asks</div></div><div id="gp-r6" style="position:absolute;left:120px;top:614px;width:1680px;height:56px;opacity:0">
+      <div class="mono ink2" style="position:absolute;left:0;top:12px;font-size:28px;width:520px">TASK_EXECUTION_QUALITY</div>
+      <div id="gp-b6" style="position:absolute;left:540px;top:8px;height:40px;width:910px;background:#2E3644;border-radius:3px;transform-origin:0 50%"></div>
+      <div class="mono ink3" style="position:absolute;left:1470px;top:12px;font-size:28px">91% · 289 asks</div></div><div id="gp-r7" style="position:absolute;left:120px;top:688px;width:1680px;height:56px;opacity:0">
+      <div class="mono ink2" style="position:absolute;left:0;top:12px;font-size:28px;width:520px">REGULATORY_FILING_MONITOR</div>
+      <div id="gp-b7" style="position:absolute;left:540px;top:8px;height:40px;width:930px;background:#2E3644;border-radius:3px;transform-origin:0 50%"></div>
+      <div class="mono ink3" style="position:absolute;left:1490px;top:12px;font-size:28px">93% · 230 asks</div></div>
+    <div id="gp-q" class="disp" style="position:absolute;left:120px;top:780px;font-size:76px">How much money is in this Solana pool?</div>
+    <div id="gp-big" style="position:absolute;inset:0;opacity:0;background:#0A0C10">
+      <div class="mono ink3" style="position:absolute;left:120px;top:200px;font-size:28px">BisonFi pool 8FnX3xo2…6oj3veJpbFzLo</div>
+      <div class="disp" style="position:absolute;left:120px;top:270px;font-size:150px">asked <span id="gp-216" style="display:inline-block;transform-origin:0 80%">0</span></div>
+      <div id="gp-zero" class="disp flag" style="position:absolute;left:120px;top:460px;font-size:150px;opacity:0">answered 0</div>
+      <div id="gp-e0" class="mono flag" style="position:absolute;left:120px;top:700px;font-size:28px;opacity:0">400 unsupported_pool · not an Orca, Raydium or Meteora pool</div><div id="gp-e1" class="mono flag" style="position:absolute;left:120px;top:750px;font-size:28px;opacity:0">400 unsupported_pool · not an Orca, Raydium or Meteora pool</div><div id="gp-e2" class="mono flag" style="position:absolute;left:120px;top:800px;font-size:28px;opacity:0">400 unsupported_pool · not an Orca, Raydium or Meteora pool</div><div id="gp-e3" class="mono flag" style="position:absolute;left:120px;top:850px;font-size:28px;opacity:0">400 unsupported_pool · not an Orca, Raydium or Meteora pool</div></div></div>
+      </div>
+    <div class="gap-band" style="position:absolute;left:0;width:1920px;top:0px;height:136px;background:#141821;border-top:2px solid #D9B36C"></div><div class="gap-band" style="position:absolute;left:0;width:1920px;top:135px;height:136px;background:#141821;border-top:2px solid #D9B36C"></div><div class="gap-band" style="position:absolute;left:0;width:1920px;top:270px;height:136px;background:#141821;border-top:2px solid #D9B36C"></div><div class="gap-band" style="position:absolute;left:0;width:1920px;top:405px;height:136px;background:#141821;border-top:2px solid #D9B36C"></div><div class="gap-band" style="position:absolute;left:0;width:1920px;top:540px;height:136px;background:#141821;border-top:2px solid #D9B36C"></div><div class="gap-band" style="position:absolute;left:0;width:1920px;top:675px;height:136px;background:#141821;border-top:2px solid #D9B36C"></div><div class="gap-band" style="position:absolute;left:0;width:1920px;top:810px;height:136px;background:#141821;border-top:2px solid #D9B36C"></div><div class="gap-band" style="position:absolute;left:0;width:1920px;top:945px;height:136px;background:#141821;border-top:2px solid #D9B36C"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#gap-stage",{opacity:0},{opacity:1,duration:0.02},0.34);tl.fromTo(".gap-band",{scaleX:0,transformOrigin:"0% 50%"},{scaleX:1,duration:0.34,ease:"power3.in",stagger:0.025},0);tl.to(".gap-band",{scaleX:0,transformOrigin:"100% 50%",duration:0.42,ease:"power3.out",stagger:0.025},0.36);tl.fromTo("#gap-cam",{scale:1},{scale:1.03,duration:17.35,ease:"sine.inOut",transformOrigin:"50% 45%"},0);tl.fromTo("#gp-r0",{opacity:0},{opacity:1,duration:0.25},1.05);tl.fromTo("#gp-b0",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.out"},1.05);tl.fromTo("#gp-r1",{opacity:0},{opacity:1,duration:0.25},1.17);tl.fromTo("#gp-b1",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.out"},1.17);tl.fromTo("#gp-r2",{opacity:0},{opacity:1,duration:0.25},1.29);tl.fromTo("#gp-b2",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.out"},1.29);tl.fromTo("#gp-r3",{opacity:0},{opacity:1,duration:0.25},1.41);tl.fromTo("#gp-b3",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.out"},1.41);tl.fromTo("#gp-r4",{opacity:0},{opacity:1,duration:0.25},1.53);tl.fromTo("#gp-b4",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.out"},1.53);tl.fromTo("#gp-r5",{opacity:0},{opacity:1,duration:0.25},1.65);tl.fromTo("#gp-b5",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.out"},1.65);tl.fromTo("#gp-r6",{opacity:0},{opacity:1,duration:0.25},1.77);tl.fromTo("#gp-b6",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.out"},1.77);tl.fromTo("#gp-r7",{opacity:0},{opacity:1,duration:0.25},1.89);tl.fromTo("#gp-b7",{scaleX:0},{scaleX:1,duration:0.6,ease:"power3.out"},1.89);tl.to("#gp-r0",{x:12,duration:0.08,yoyo:true,repeat:3},4.05);tl.fromTo("#gp-q",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.95,ease:"steps(38)"},5.45);tl.to(["#gp-r0","#gp-r1","#gp-r2","#gp-r3","#gp-r4","#gp-r5","#gp-r6","#gp-r7","#gp-q"],{opacity:0,duration:0.25},11.23);tl.fromTo("#gp-big",{opacity:0},{opacity:1,duration:0.35,ease:"power1.out"},11.43);{const o={v:0};tl.fromTo(o,{v:0},{v:216,duration:1.1,ease:"power3.out",onUpdate:()=>{const e=document.querySelector("#gp-216");const v=Math.round(o.v);e.textContent=String(v);gsap.set(e,{scale:0.82+0.18*(o.v/216)});}},11.63);}tl.fromTo("#gp-zero",{opacity:0,y:20},{opacity:1,x:0,y:0,scale:1,duration:0.3,ease:"power3.out"},15.33);tl.fromTo("#gp-e0",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},12.43);tl.fromTo("#gp-e1",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},12.58);tl.fromTo("#gp-e2",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},12.73);tl.fromTo("#gp-e3",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},12.88);tl.to("#gap-stage",{x:-576,opacity:0.35,duration:0.65,ease:"power3.inOut"},16.7);
+    window.__timelines["gap"] = tl;
+  </script>
+</template>

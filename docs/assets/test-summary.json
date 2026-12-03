@@ -1,10 +1,16 @@
 {
-  "tests": 99,
-  "passed": 99,
+  "tests": 147,
+  "passed": 147,
   "failed": 0,
-  "files": 12,
-  "generatedAt": "2026-12-02T18:39:21.355Z",
+  "files": 19,
+  "coverage": {
+    "lines": 80.21,
+    "branches": 85.92,
+    "functions": 83.64
+  },
+  "generatedAt": "2026-12-03T20:37:41.906Z",
   "node": "v22.19.0",
-  "label": "99 passing",
-  "color": "brightgreen"
+  "label": "147 passing",
+  "color": "brightgreen",
+  "coverageLabel": "80% lines"
 }

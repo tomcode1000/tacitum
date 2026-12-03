@@ -1,0 +1,39 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0A0C10;color:#ECEFF4;font-family:Inter,sans-serif;font-variant-numeric:tabular-nums}
+.paper{position:absolute;inset:0;background:#0A0C10;background-image:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22240%22%20height%3D%22240%22%3E%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.9%22%20numOctaves%3D%222%22%20seed%3D%227%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%201%20%200%200%200%200%201%20%200%200%200%200%201%20%200%200%200%200.05%200%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22240%22%20height%3D%22240%22%20filter%3D%22url(%23n)%22%2F%3E%3C%2Fsvg%3E")}
+.stage{position:absolute;inset:0}
+.line{position:absolute;top:0;bottom:0;left:0;width:2px;background:#D9B36C}
+.mono{font-family:"JetBrains Mono",monospace}
+.disp{font-family:Inter,sans-serif;font-weight:700;letter-spacing:-0.035em;line-height:1.02}
+.ink2{color:#AEB6C4}.ink3{color:#7D8796}.brass{color:#D9B36C}.clear{color:#349A78}.flag{color:#D64B55}
+.row{position:absolute;left:120px;right:120px;height:64px;display:flex;align-items:center;gap:28px;border-bottom:1px solid #232A36;font-family:"JetBrains Mono",monospace;font-size:28px;white-space:nowrap}
+.row .t{color:#7D8796;width:140px;flex:none}.row .i{color:#AEB6C4;width:470px;flex:none;overflow:hidden}.row .p{flex:1;color:#ECEFF4;overflow:hidden}.row .w{color:#7D8796;width:230px;flex:none;text-align:right}
+.panel{position:absolute;background:#141821;border:1px solid #232A36;border-radius:14px;overflow:hidden}
+.sheet{position:absolute;left:100px;top:64px;width:1720px;height:952px;overflow:hidden;border-radius:14px;border:1px solid #2E3644;background:#0F1218}
+.sheet .in{position:absolute;left:0;top:0;width:1920px;height:1400px;transform-origin:0 0}
+.sheet img{position:absolute;left:0;top:0;width:1920px;height:1400px}
+.hl{position:absolute;border:3px solid #D9B36C;border-radius:10px}
+.cap{position:absolute;font-family:Inter,sans-serif;font-weight:700;letter-spacing:-0.02em;font-size:40px;color:#ECEFF4}
+.chip{display:inline-block;padding:10px 18px;border:2px solid currentColor;border-radius:8px;font-family:"JetBrains Mono",monospace;font-size:28px}
+</style>
+  <div id="root" data-composition-id="bought" data-width="1920" data-height="1080">
+    <div id="bought-stage" class="stage"><div class="paper"></div><div id="bought-cam" class="stage"><div id="bt-r0" class="row" style="top:220px"><span class="t">18:31:02</span><span class="i">LIQUIDITY_DEPTH_VERIFY</span><span class="p">{"pool":"3ucNos4N…omsUxv"}</span><span class="w">0x4b17…F805</span></div><div id="bt-r1" class="row" style="top:302px"><span class="t">18:31:05</span><span class="i">LIQUIDITY_DEPTH_VERIFY</span><span class="p">{"pool":"8FnX3xo2…JpbFzLo"}</span><span class="w">0x4b17…F805</span></div><div id="bt-r2" class="row" style="top:384px"><span class="t">18:31:09</span><span class="i">LIQUIDITY_DEPTH_VERIFY</span><span class="p">{"pool":"BZtgQEyS…R8mUU"}</span><span class="w">0x4b17…F805</span></div><div id="bt-r3" class="row" style="top:466px"><span class="t">18:31:12</span><span class="i">LIQUIDITY_DEPTH_VERIFY</span><span class="p">{"pool":"58oQChx4…LYQo2"}</span><span class="w">0x4b17…F805</span></div><div id="bt-new" class="mono brass" style="position:absolute;left:1440px;top:580px;font-size:28px;opacity:0">↑ a wallet with no history</div>
+    <div id="bt-split" style="position:absolute;inset:0;opacity:0;background:#0A0C10">
+      <div class="panel" style="left:100px;top:180px;width:840px;height:620px;padding:50px;border-color:#349A78">
+        <div class="mono ink3" style="font-size:28px">tacitum-pool-depth · bought via Tacitum</div>
+        <div class="disp" style="font-size:118px;margin-top:90px"><span id="bt-ours" style="display:inline-block;transform-origin:0 80%">$0</span></div>
+        <div class="mono ink2" style="font-size:28px;margin-top:40px">signal 0x598d…a500</div><div class="mono clear" style="font-size:28px;margin-top:10px">= the pool's own vaults on chain</div></div>
+      <div class="panel" style="left:980px;top:180px;width:840px;height:620px;padding:50px;border-color:#D64B55">
+        <div class="mono ink3" style="font-size:28px">the router's pick · liq-bitstamp-book</div>
+        <div id="bt-zero" class="disp flag" style="font-size:118px;margin-top:90px;opacity:0">$0</div>
+        <div class="mono ink2" style="font-size:28px;margin-top:40px">signal 0xe894…3140</div><div class="mono ink3" style="font-size:28px;margin-top:10px">same pool, same question</div></div></div></div>
+      <div id="bought-edge" style="position:absolute;left:0;top:0;bottom:0;width:3px;background:#D9B36C"></div></div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#bought-stage",{x:1920},{x:0,duration:0.65,ease:"power3.inOut"},0);tl.fromTo("#bought-edge",{opacity:1},{opacity:0,duration:0.2},0.65);tl.fromTo("#bought-cam",{scale:1},{scale:1.03,duration:15.4,ease:"sine.inOut",transformOrigin:"50% 45%"},0);tl.fromTo("#bt-r0",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1.5,ease:"steps(60)"},2.45);tl.fromTo("#bt-r1",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1.5,ease:"steps(60)"},2.85);tl.fromTo("#bt-r2",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1.5,ease:"steps(60)"},3.25);tl.fromTo("#bt-r3",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1.5,ease:"steps(60)"},3.65);tl.to("#bt-r1",{backgroundColor:"rgba(217,179,108,0.12)",duration:0.3},4.65);tl.fromTo("#bt-new",{opacity:0,y:16},{opacity:1,x:0,y:0,scale:1,duration:0.4,ease:"power3.out"},5.45);tl.fromTo("#bt-split",{opacity:0},{opacity:1,duration:0.35,ease:"power1.out"},8.1);{const o={v:0};tl.fromTo(o,{v:0},{v:4170858,duration:1.4,ease:"power3.out",onUpdate:()=>{const e=document.querySelector("#bt-ours");const v=Math.round(o.v);e.textContent="$"+v.toLocaleString("en-US");gsap.set(e,{scale:0.82+0.18*(o.v/4170858)});}},8.6);}tl.fromTo("#bt-zero",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:0.28,ease:"back.out(2.4)"},12);tl.fromTo("#bt-split",{x:0},{x:9,duration:0.05,yoyo:true,repeat:5,ease:"none"},12.25);tl.to("#bought-stage",{x:-576,opacity:0.35,duration:0.65,ease:"power3.inOut"},14.75);
+    window.__timelines["bought"] = tl;
+  </script>
+</template>

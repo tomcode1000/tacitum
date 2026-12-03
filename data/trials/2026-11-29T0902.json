@@ -1,0 +1,35 @@
+{
+  "startedAt": "2026-11-29T09:02:38.549Z",
+  "pool": "0xff7b916dee345bcba14a732685e50a9dc82de309",
+  "minAgeH": 6,
+  "spend": {
+    "payer": "0x68Be08fa4Ec288f4510aBad03fC5A4E065C66288",
+    "withdrawTx": "0x312ff86b22d4867f84878ff16c7cb184bceb72644e77d2270c2ee7594748ae92",
+    "anonymitySet": 31,
+    "depositAgeH": 96.1,
+    "costUsd": 0.24,
+    "parties": 4
+  },
+  "trace": {
+    "withdrawBlock": 12235836,
+    "candidates": 31,
+    "chance": 0.03225806451612903,
+    "latestDeposit": 0,
+    "latestApproval": 0,
+    "oldestDeposit": 0,
+    "sameRelayer": 0.03225806451612903,
+    "freshestDepositor": 0.03225806451612903
+  },
+  "deposit": {
+    "desk": "0x8E33CF0327b160c60F6Af28D711374b91DF71094",
+    "mintTx": "0xce22bf123b8a5ad4a1486bd15339c3b2d7dbd36b37c2797ed104e4a9cb8f594c",
+    "depositTx": "0x452027f21afa2ef4940d17e36e387475fbb0652a90b1ffe1f5f088e06b279dd8"
+  },
+  "screened": [
+    {
+      "verdict": "approve",
+      "miner": 731002
+    }
+  ],
+  "finishedAt": "2026-11-29T09:29:04.141Z"
+}

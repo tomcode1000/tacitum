@@ -1,0 +1,1034 @@
+{
+  "real": {
+    "counterparty": {
+      "name": "Siemens Aktiengesellschaft",
+      "jurisdiction": "DE"
+    },
+    "startedAt": "2026-11-23T12:49:03.172Z",
+    "finishedAt": "2026-11-23T12:54:10.819Z",
+    "payer": "0xB68F6D03159600CB7715f98e9D5D555326fd7666",
+    "overall": "CLEAR",
+    "verdicts": {
+      "sanctions": "CLEAR",
+      "registry": "CLEAR",
+      "filings": "INFO",
+      "news": "CLEAR"
+    },
+    "costUsd": 0.06,
+    "paidCalls": 6,
+    "checks": {
+      "registry": {
+        "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+        "params": {
+          "company": "Siemens Aktiengesellschaft",
+          "jurisdiction": "DE"
+        },
+        "answers": [
+          {
+            "minerId": 77393,
+            "miner": "ZK Corporate Registry — Exact Identity and Status",
+            "ok": true,
+            "status": 200,
+            "result": {
+              "legal_name": "Siemens Aktiengesellschaft",
+              "registration_id": "HRB 6684",
+              "active": true,
+              "jurisdiction": "DE",
+              "registered_address": "Werner-von-Siemens-Str. 1, München, DE-BY, 80333, DE",
+              "incorporated": "1996-08-27"
+            },
+            "costUsd": 0.01,
+            "signal": "0x0228b4f0a9708a5869413f7eb8887bf4ec268fc3161c5a67f5d79ab9689d4eda",
+            "receipt": null
+          },
+          {
+            "minerId": 5186,
+            "ok": false,
+            "status": 404,
+            "result": null,
+            "error": "miner_not_found",
+            "costUsd": 0,
+            "receipt": null
+          },
+          {
+            "minerId": 7393,
+            "miner": "DataWire Corporate Registry Lookup",
+            "ok": true,
+            "status": 200,
+            "result": {
+              "legal_name": "Siemens Aktiengesellschaft",
+              "registration_id": "HRB 6684",
+              "active": true,
+              "jurisdiction": "DE",
+              "registered_address": "Werner-von-Siemens-Str. 1, München, DE-BY, 80333, DE",
+              "incorporated": "1996-08-27"
+            },
+            "costUsd": 0.01,
+            "signal": "0x1d8ac19c0b435fc259a87a657073628ee59d896a70a5d252a475f5a761b3e8e9",
+            "receipt": null
+          }
+        ]
+      },
+      "filings": {
+        "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+        "params": {
+          "entity": "Siemens Aktiengesellschaft",
+          "period": "last 12 months"
+        },
+        "answers": [
+          {
+            "minerId": 77131,
+            "miner": "Filing Window",
+            "ok": true,
+            "status": 200,
+            "result": {
+              "entity": "Siemens Aktiengesellschaft",
+              "filing_count": 0,
+              "filings": null,
+              "urls": null
+            },
+            "costUsd": 0.01,
+            "signal": "0x84721005c14779b9c22fd8c61a22e778ce69deb1dbe3ea53b94725f311367788",
+            "receipt": null
+          }
+        ]
+      },
+      "sanctions": {
+        "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+        "params": {
+          "name": "Siemens Aktiengesellschaft"
+        },
+        "answers": [
+          {
+            "minerId": 731002,
+            "miner": "Counterproof Sanctions Screener",
+            "ok": true,
+            "status": 200,
+            "result": {
+              "name": "Siemens Aktiengesellschaft",
+              "matched": false,
+              "matches": null,
+              "lists": [
+                "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+                "UN Security Council Consolidated List (published 2026-11-12)",
+                "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+                "UK Sanctions List (published 2026-11-10)"
+              ],
+              "match_score": 0
+            },
+            "costUsd": 0.01,
+            "signal": "0xaee5c7955e9357d4e12fa314c546296413363533e58cb67403894b550a2ec5d1",
+            "receipt": null
+          },
+          {
+            "minerId": 710637,
+            "miner": "Sanctions Name Evidence",
+            "ok": true,
+            "status": 200,
+            "result": {
+              "name": "Siemens Aktiengesellschaft",
+              "matched": false,
+              "matches": null,
+              "lists": [
+                "OFAC SDN",
+                "OFAC Consolidated (non-SDN)",
+                "UK Sanctions List (entities only)",
+                "Canada autonomous sanctions (entities only)",
+                "EU Financial Sanctions (entities only)",
+                "US BIS Entity List (export controls)",
+                "US BIS Military End User List (export controls)",
+                "US BIS Denied Persons List (dated standard export-denial orders)",
+                "UK Sanctions List (ships)",
+                "US BIS Entity List (additional primary-row corroborated records)",
+                "Canada autonomous sanctions (November 5 additional entities)",
+                "Canada autonomous sanctions (corroborated ships)",
+                "Canada autonomous sanctions (November 5 Iranian entity amendment)"
+              ],
+              "match_score": 0
+            },
+            "costUsd": 0.01,
+            "signal": "0x08b9d20340f950eb96e63ba0b3558f5e26aa62fc9fecc13c129b6860b3620519",
+            "receipt": null
+          }
+        ]
+      },
+      "news": {
+        "intent": "NEWS_SEARCH_GENERAL",
+        "params": {
+          "query": "Siemens Aktiengesellschaft"
+        },
+        "answers": [
+          {
+            "minerId": 7314402,
+            "miner": "Tacitum Adverse Media Screen",
+            "ok": true,
+            "status": 200,
+            "result": {
+              "answer": "No adverse media naming Siemens Aktiengesellschaft found in English-language news over the last 12 months.",
+              "result_count": 0,
+              "sources": null,
+              "brief": "No adverse media on Siemens Aktiengesellschaft in 12 months"
+            },
+            "costUsd": 0.01,
+            "signal": "0x2df785159640e4bdbd95fa6775718b5bb0c6e46fc486d631fc79a44782330af3",
+            "receipt": null
+          }
+        ]
+      }
+    },
+    "verification": [
+      {
+        "signal": "0x0228b4f0a9708a5869413f7eb8887bf4ec268fc3161c5a67f5d79ab9689d4eda",
+        "found": true,
+        "payerMatches": true,
+        "txMatches": true,
+        "publicQuestion": "[intent] CORPORATE_REGISTRY_LOOKUP_GENERAL → {\"company\":\"Siemens Aktiengesellschaft\",\"jurisdiction\":\"DE\"}"
+      },
+      {
+        "signal": "0x1d8ac19c0b435fc259a87a657073628ee59d896a70a5d252a475f5a761b3e8e9",
+        "found": true,
+        "payerMatches": true,
+        "txMatches": true,
+        "publicQuestion": "[intent] CORPORATE_REGISTRY_LOOKUP_GENERAL → {\"company\":\"Siemens Aktiengesellschaft\",\"jurisdiction\":\"DE\"}"
+      },
+      {
+        "signal": "0x84721005c14779b9c22fd8c61a22e778ce69deb1dbe3ea53b94725f311367788",
+        "found": true,
+        "payerMatches": true,
+        "txMatches": true,
+        "publicQuestion": "[intent] REGULATORY_FILING_MONITOR_GENERAL → {\"entity\":\"Siemens Aktiengesellschaft\",\"period\":\"last 12 months\"}"
+      },
+      {
+        "signal": "0xaee5c7955e9357d4e12fa314c546296413363533e58cb67403894b550a2ec5d1",
+        "found": true,
+        "payerMatches": true,
+        "txMatches": true,
+        "publicQuestion": "[intent] SANCTIONS_SCREENING_MATCH_GENERAL → {\"name\":\"Siemens Aktiengesellschaft\"}"
+      },
+      {
+        "signal": "0x08b9d20340f950eb96e63ba0b3558f5e26aa62fc9fecc13c129b6860b3620519",
+        "found": true,
+        "payerMatches": true,
+        "txMatches": true,
+        "publicQuestion": "[intent] SANCTIONS_SCREENING_MATCH_GENERAL → {\"name\":\"Siemens Aktiengesellschaft\"}"
+      },
+      {
+        "signal": "0x2df785159640e4bdbd95fa6775718b5bb0c6e46fc486d631fc79a44782330af3",
+        "found": true,
+        "payerMatches": true,
+        "txMatches": true,
+        "publicQuestion": "[intent] NEWS_SEARCH_GENERAL → {\"query\":\"Siemens Aktiengesellschaft\"}"
+      }
+    ],
+    "privacy": {
+      "k": 4,
+      "parties": [
+        "Volkswagen Aktiengesellschaft",
+        "Siemens Aktiengesellschaft",
+        "Deutsche Bank Aktiengesellschaft",
+        "Bayer Aktiengesellschaft"
+      ],
+      "costUsd": 0.22,
+      "funder": "0xff7b916dee345bcba14a732685e50a9dc82de309",
+      "fundedUsd": 0.5,
+      "fundingTx": "0xbc13b908abba671589e6ef600011d03a5b38aa9bc68cbab9722f6c144eba0462",
+      "measured": {
+        "best": "0.31",
+        "ci": [
+          0.18,
+          0.49
+        ],
+        "runs": 32
+      },
+      "viaPool": true,
+      "anonymitySet": 22
+    }
+  },
+  "k": 4,
+  "strategy": "matched",
+  "parties": [
+    "Volkswagen Aktiengesellschaft",
+    "Siemens Aktiengesellschaft",
+    "Deutsche Bank Aktiengesellschaft",
+    "Bayer Aktiengesellschaft"
+  ],
+  "targetIndex": 1,
+  "order": [
+    {
+      "name": "Volkswagen Aktiengesellschaft",
+      "check": "news"
+    },
+    {
+      "name": "Deutsche Bank Aktiengesellschaft",
+      "check": "news"
+    },
+    {
+      "name": "Volkswagen Aktiengesellschaft",
+      "check": "sanctions"
+    },
+    {
+      "name": "Bayer Aktiengesellschaft",
+      "check": "filings"
+    },
+    {
+      "name": "Bayer Aktiengesellschaft",
+      "check": "sanctions"
+    },
+    {
+      "name": "Deutsche Bank Aktiengesellschaft",
+      "check": "filings"
+    },
+    {
+      "name": "Volkswagen Aktiengesellschaft",
+      "check": "filings"
+    },
+    {
+      "name": "Deutsche Bank Aktiengesellschaft",
+      "check": "sanctions"
+    },
+    {
+      "name": "Siemens Aktiengesellschaft",
+      "check": "registry"
+    },
+    {
+      "name": "Volkswagen Aktiengesellschaft",
+      "check": "registry"
+    },
+    {
+      "name": "Siemens Aktiengesellschaft",
+      "check": "filings"
+    },
+    {
+      "name": "Siemens Aktiengesellschaft",
+      "check": "sanctions"
+    },
+    {
+      "name": "Bayer Aktiengesellschaft",
+      "check": "registry"
+    },
+    {
+      "name": "Deutsche Bank Aktiengesellschaft",
+      "check": "registry"
+    },
+    {
+      "name": "Bayer Aktiengesellschaft",
+      "check": "news"
+    },
+    {
+      "name": "Siemens Aktiengesellschaft",
+      "check": "news"
+    }
+  ],
+  "costUsd": 0.22,
+  "decoys": [
+    {
+      "counterparty": {
+        "name": "Volkswagen Aktiengesellschaft",
+        "jurisdiction": "DE"
+      },
+      "startedAt": "2026-11-23T12:49:03.172Z",
+      "finishedAt": "2026-11-23T12:54:07.031Z",
+      "payer": "0xB68F6D03159600CB7715f98e9D5D555326fd7666",
+      "overall": "REVIEW",
+      "verdicts": {
+        "sanctions": "CLEAR",
+        "registry": "REVIEW",
+        "filings": "REVIEW",
+        "news": "CLEAR"
+      },
+      "costUsd": 0.05,
+      "paidCalls": 5,
+      "checks": {
+        "news": {
+          "intent": "NEWS_SEARCH_GENERAL",
+          "params": {
+            "query": "Volkswagen Aktiengesellschaft"
+          },
+          "answers": [
+            {
+              "minerId": 7314402,
+              "miner": "Tacitum Adverse Media Screen",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "answer": "No adverse media naming Volkswagen Aktiengesellschaft found in English-language news over the last 12 months.",
+                "result_count": 0,
+                "sources": null,
+                "brief": "No adverse media on Volkswagen Aktiengesellschaft in 12 months"
+              },
+              "costUsd": 0.01,
+              "signal": "0xe3b28991577c5e16d1e96ae7d1ba5308a3f3f0c7e5a1f500e60f47994264c836",
+              "receipt": null
+            }
+          ]
+        },
+        "sanctions": {
+          "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+          "params": {
+            "name": "Volkswagen Aktiengesellschaft"
+          },
+          "answers": [
+            {
+              "minerId": 731002,
+              "miner": "Counterproof Sanctions Screener",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "name": "Volkswagen Aktiengesellschaft",
+                "matched": false,
+                "matches": null,
+                "lists": [
+                  "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+                  "UN Security Council Consolidated List (published 2026-11-12)",
+                  "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+                  "UK Sanctions List (published 2026-11-10)"
+                ],
+                "match_score": 0
+              },
+              "costUsd": 0.01,
+              "signal": "0xfe742a772e3e06b7e8b2a120d1449a5a7046a4e03eb3a4982f4211a87d0b1b16",
+              "receipt": null
+            },
+            {
+              "minerId": 710637,
+              "miner": "Sanctions Name Evidence",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "name": "Volkswagen Aktiengesellschaft",
+                "matched": false,
+                "matches": null,
+                "lists": [
+                  "OFAC SDN",
+                  "OFAC Consolidated (non-SDN)",
+                  "UK Sanctions List (entities only)",
+                  "Canada autonomous sanctions (entities only)",
+                  "EU Financial Sanctions (entities only)",
+                  "US BIS Entity List (export controls)",
+                  "US BIS Military End User List (export controls)",
+                  "US BIS Denied Persons List (dated standard export-denial orders)",
+                  "UK Sanctions List (ships)",
+                  "US BIS Entity List (additional primary-row corroborated records)",
+                  "Canada autonomous sanctions (November 5 additional entities)",
+                  "Canada autonomous sanctions (corroborated ships)",
+                  "Canada autonomous sanctions (November 5 Iranian entity amendment)"
+                ],
+                "match_score": 0
+              },
+              "costUsd": 0.01,
+              "signal": "0x5d99046afa68f4e72123f95cdca4be1d3dfa7c2bba82735de34d7a5f95ece1f3",
+              "receipt": null
+            }
+          ]
+        },
+        "filings": {
+          "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+          "params": {
+            "entity": "Volkswagen Aktiengesellschaft",
+            "period": "last 12 months"
+          },
+          "answers": [
+            {
+              "minerId": 77131,
+              "ok": false,
+              "status": 500,
+              "result": null,
+              "error": "miner error error [entity_not_found]: No exact issuer name or ticker was found in the SEC directory; use its CIK.",
+              "costUsd": 0,
+              "receipt": null
+            }
+          ]
+        },
+        "registry": {
+          "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+          "params": {
+            "company": "Volkswagen Aktiengesellschaft",
+            "jurisdiction": "DE"
+          },
+          "answers": [
+            {
+              "minerId": 77393,
+              "miner": "ZK Corporate Registry — Exact Identity and Status",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "active": null,
+                "as_of": "2026-11-23T12:50:57.276Z",
+                "attribution": "GLEIF Global LEI Index: CC0 1.0. Companies House: Crown copyright, Open Government Licence v3.0. Contains data under the Norwegian Licence for Open Government Data (NLOD 2.0) distributed by Brønnøysundregistrene; fields selected and reformatted. French Annuaire des Entreprises: Licence Ouverte 2.0, INSEE/RNE data. SEC EDGAR: US Government public records.",
+                "candidates": [
+                  {
+                    "jurisdiction": "DE",
+                    "legal_name": "VOLKSWAGEN AKTIENGESELLSCHAFT",
+                    "lei": "549300PSVDV3P50KHS39",
+                    "registration_id": null
+                  },
+                  {
+                    "jurisdiction": "DE",
+                    "legal_name": "VOLKSWAGEN AKTIENGESELLSCHAFT",
+                    "lei": "529900NNUPAGGOMPXZ31",
+                    "registration_id": "HRB 100484"
+                  },
+                  {
+                    "jurisdiction": "DE",
+                    "legal_name": "Volkswagen Versicherung Aktiengesellschaft",
+                    "lei": "529900IOM6A5EQ1UGQ67",
+                    "registration_id": "HRB 200232"
+                  }
+                ],
+                "confidence": 0,
+                "found": false,
+                "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+                "match_count": 3,
+                "observed_at": "2026-11-23T12:50:57.276Z",
+                "query": "Volkswagen Aktiengesellschaft",
+                "reason": "ambiguous_or_nonexact_name",
+                "search_complete": true,
+                "sources": [
+                  {
+                    "observed_at": "2026-11-23T12:50:57.276Z",
+                    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=VOLKSWAGEN+AKTIENGESELLSCHAFT&filter%5Bentity.jurisdiction%5D=DE&page%5Bsize%5D=100"
+                  }
+                ],
+                "status_active": null,
+                "summary": "No unique exact legal identity was verified in the requested jurisdiction. Supply the full registered legal name or a registry identifier/LEI; candidate names are not a status verdict."
+              },
+              "costUsd": 0.01,
+              "signal": "0xb1ea95e5ffa4a6c2f8ccd5269aad969a820a0e0e4d957ef169f20f2e4272aca3",
+              "receipt": null
+            },
+            {
+              "minerId": 5186,
+              "ok": false,
+              "status": 404,
+              "result": null,
+              "error": "miner_not_found",
+              "costUsd": 0,
+              "receipt": null
+            },
+            {
+              "minerId": 7393,
+              "miner": "DataWire Corporate Registry Lookup",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "legal_name": "VOLKSWAGEN AKTIENGESELLSCHAFT",
+                "registration_id": "HRB 100484",
+                "active": null,
+                "jurisdiction": "DE",
+                "registered_address": null,
+                "incorporated": null
+              },
+              "costUsd": 0.01,
+              "signal": "0x0cca3829d19a399c9f3c6db3671c09cd3e306a822f0fb81adc46285327e9f1d7",
+              "receipt": null
+            }
+          ]
+        }
+      },
+      "verification": [
+        {
+          "signal": "0xe3b28991577c5e16d1e96ae7d1ba5308a3f3f0c7e5a1f500e60f47994264c836",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] NEWS_SEARCH_GENERAL → {\"query\":\"Volkswagen Aktiengesellschaft\"}"
+        },
+        {
+          "signal": "0xfe742a772e3e06b7e8b2a120d1449a5a7046a4e03eb3a4982f4211a87d0b1b16",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] SANCTIONS_SCREENING_MATCH_GENERAL → {\"name\":\"Volkswagen Aktiengesellschaft\"}"
+        },
+        {
+          "signal": "0x5d99046afa68f4e72123f95cdca4be1d3dfa7c2bba82735de34d7a5f95ece1f3",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] SANCTIONS_SCREENING_MATCH_GENERAL → {\"name\":\"Volkswagen Aktiengesellschaft\"}"
+        },
+        {
+          "signal": "0xb1ea95e5ffa4a6c2f8ccd5269aad969a820a0e0e4d957ef169f20f2e4272aca3",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] CORPORATE_REGISTRY_LOOKUP_GENERAL → {\"company\":\"Volkswagen Aktiengesellschaft\",\"jurisdiction\":\"DE\"}"
+        },
+        {
+          "signal": "0x0cca3829d19a399c9f3c6db3671c09cd3e306a822f0fb81adc46285327e9f1d7",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] CORPORATE_REGISTRY_LOOKUP_GENERAL → {\"company\":\"Volkswagen Aktiengesellschaft\",\"jurisdiction\":\"DE\"}"
+        }
+      ]
+    },
+    {
+      "counterparty": {
+        "name": "Deutsche Bank Aktiengesellschaft",
+        "jurisdiction": "DE"
+      },
+      "startedAt": "2026-11-23T12:49:03.172Z",
+      "finishedAt": "2026-11-23T12:54:15.796Z",
+      "payer": "0xB68F6D03159600CB7715f98e9D5D555326fd7666",
+      "overall": "FLAG",
+      "verdicts": {
+        "sanctions": "CLEAR",
+        "registry": "REVIEW",
+        "filings": "REVIEW",
+        "news": "FLAG"
+      },
+      "costUsd": 0.05,
+      "paidCalls": 5,
+      "checks": {
+        "news": {
+          "intent": "NEWS_SEARCH_GENERAL",
+          "params": {
+            "query": "Deutsche Bank Aktiengesellschaft"
+          },
+          "answers": [
+            {
+              "minerId": 7314402,
+              "miner": "Tacitum Adverse Media Screen",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "answer": "2 adverse news items naming Deutsche Bank Aktiengesellschaft in the last 12 months from 2 sources, mainly fraud, investigation. Latest: Did You Lose Money on Deutsche Bank Aktiengesellschaft Stock? The Law Offices of Howard G. Smith Announces Securities Fraud Investigation After 4.66% Share Price Decline (FinancialContent, 2026-11-18).",
+                "result_count": 2,
+                "sources": [
+                  "FinancialContent",
+                  "Business Wire"
+                ],
+                "brief": "2 adverse items on Deutsche Bank Aktiengesellschaft, risk high"
+              },
+              "costUsd": 0.01,
+              "signal": "0x8dad56f47d57a60e95ae9a96a65c6f06c420ab9bbc1a1be9511758d81c094ee9",
+              "receipt": null
+            }
+          ]
+        },
+        "filings": {
+          "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+          "params": {
+            "entity": "Deutsche Bank Aktiengesellschaft",
+            "period": "last 12 months"
+          },
+          "answers": [
+            {
+              "minerId": 77131,
+              "ok": false,
+              "status": 500,
+              "result": null,
+              "error": "miner error error [result_too_large]: More than 500 filings match; use a shorter period or an exact form suffix.",
+              "costUsd": 0,
+              "receipt": null
+            }
+          ]
+        },
+        "sanctions": {
+          "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+          "params": {
+            "name": "Deutsche Bank Aktiengesellschaft"
+          },
+          "answers": [
+            {
+              "minerId": 731002,
+              "miner": "Counterproof Sanctions Screener",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "name": "Deutsche Bank Aktiengesellschaft",
+                "matched": false,
+                "matches": null,
+                "lists": [
+                  "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+                  "UN Security Council Consolidated List (published 2026-11-12)",
+                  "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+                  "UK Sanctions List (published 2026-11-10)"
+                ],
+                "match_score": 0
+              },
+              "costUsd": 0.01,
+              "signal": "0x5808d1a0180d3b16c3e980a19ea3bbf41c366718bfe7dd65790812644b271dee",
+              "receipt": null
+            },
+            {
+              "minerId": 710637,
+              "miner": "Sanctions Name Evidence",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "name": "Deutsche Bank Aktiengesellschaft",
+                "matched": false,
+                "matches": null,
+                "lists": [
+                  "OFAC SDN",
+                  "OFAC Consolidated (non-SDN)",
+                  "UK Sanctions List (entities only)",
+                  "Canada autonomous sanctions (entities only)",
+                  "EU Financial Sanctions (entities only)",
+                  "US BIS Entity List (export controls)",
+                  "US BIS Military End User List (export controls)",
+                  "US BIS Denied Persons List (dated standard export-denial orders)",
+                  "UK Sanctions List (ships)",
+                  "US BIS Entity List (additional primary-row corroborated records)",
+                  "Canada autonomous sanctions (November 5 additional entities)",
+                  "Canada autonomous sanctions (corroborated ships)",
+                  "Canada autonomous sanctions (November 5 Iranian entity amendment)"
+                ],
+                "match_score": 0
+              },
+              "costUsd": 0.01,
+              "signal": "0xa9630e9a31453655d62e167651082492633815723141f85b664abff3e8385d68",
+              "receipt": null
+            }
+          ]
+        },
+        "registry": {
+          "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+          "params": {
+            "company": "Deutsche Bank Aktiengesellschaft",
+            "jurisdiction": "DE"
+          },
+          "answers": [
+            {
+              "minerId": 77393,
+              "miner": "ZK Corporate Registry — Exact Identity and Status",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "active": null,
+                "as_of": "2026-11-23T12:52:02.584Z",
+                "attribution": "GLEIF Global LEI Index: CC0 1.0. Companies House: Crown copyright, Open Government Licence v3.0. Contains data under the Norwegian Licence for Open Government Data (NLOD 2.0) distributed by Brønnøysundregistrene; fields selected and reformatted. French Annuaire des Entreprises: Licence Ouverte 2.0, INSEE/RNE data. SEC EDGAR: US Government public records.",
+                "candidates": [
+                  {
+                    "jurisdiction": "DE",
+                    "legal_name": "Deutsche Bank Aktiengesellschaft",
+                    "lei": "529900IH9V4I3VHQVO92",
+                    "registration_id": "310 327 481"
+                  },
+                  {
+                    "jurisdiction": "DE",
+                    "legal_name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
+                    "lei": "7LTWFZYICNSX8D621K86",
+                    "registration_id": "HRB 30000"
+                  },
+                  {
+                    "jurisdiction": "DE",
+                    "legal_name": "Deutsche Bank Bauspar-Aktiengesellschaft",
+                    "lei": "529900LKVNEX4SG4UD38",
+                    "registration_id": "HRB 27354"
+                  }
+                ],
+                "confidence": 0,
+                "found": false,
+                "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+                "match_count": 3,
+                "observed_at": "2026-11-23T12:52:02.584Z",
+                "query": "Deutsche Bank Aktiengesellschaft",
+                "reason": "ambiguous_or_nonexact_name",
+                "search_complete": true,
+                "sources": [
+                  {
+                    "observed_at": "2026-11-23T12:52:02.584Z",
+                    "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=DEUTSCHE+BANK+AKTIENGESELLSCHAFT&filter%5Bentity.jurisdiction%5D=DE&page%5Bsize%5D=100"
+                  }
+                ],
+                "status_active": null,
+                "summary": "No unique exact legal identity was verified in the requested jurisdiction. Supply the full registered legal name or a registry identifier/LEI; candidate names are not a status verdict."
+              },
+              "costUsd": 0.01,
+              "signal": "0x77aae2b19a4967ff9222be7f04f033882a7d73e1407b7a3aa26de57a44b67d52",
+              "receipt": null
+            },
+            {
+              "minerId": 5186,
+              "ok": false,
+              "status": 404,
+              "result": null,
+              "error": "miner_not_found",
+              "costUsd": 0,
+              "receipt": null
+            },
+            {
+              "minerId": 7393,
+              "miner": "DataWire Corporate Registry Lookup",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "legal_name": "Deutsche Bank Aktiengesellschaft",
+                "registration_id": null,
+                "active": null,
+                "jurisdiction": "DE",
+                "registered_address": null,
+                "incorporated": null
+              },
+              "costUsd": 0.01,
+              "signal": "0x3667453510216e090be5e9fc179bbdf5b3c7f61031d85218989b013601f3ade3",
+              "receipt": null
+            }
+          ]
+        }
+      },
+      "verification": [
+        {
+          "signal": "0x8dad56f47d57a60e95ae9a96a65c6f06c420ab9bbc1a1be9511758d81c094ee9",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] NEWS_SEARCH_GENERAL → {\"query\":\"Deutsche Bank Aktiengesellschaft\"}"
+        },
+        {
+          "signal": "0x5808d1a0180d3b16c3e980a19ea3bbf41c366718bfe7dd65790812644b271dee",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] SANCTIONS_SCREENING_MATCH_GENERAL → {\"name\":\"Deutsche Bank Aktiengesellschaft\"}"
+        },
+        {
+          "signal": "0xa9630e9a31453655d62e167651082492633815723141f85b664abff3e8385d68",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] SANCTIONS_SCREENING_MATCH_GENERAL → {\"name\":\"Deutsche Bank Aktiengesellschaft\"}"
+        },
+        {
+          "signal": "0x77aae2b19a4967ff9222be7f04f033882a7d73e1407b7a3aa26de57a44b67d52",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] CORPORATE_REGISTRY_LOOKUP_GENERAL → {\"company\":\"Deutsche Bank Aktiengesellschaft\",\"jurisdiction\":\"DE\"}"
+        },
+        {
+          "signal": "0x3667453510216e090be5e9fc179bbdf5b3c7f61031d85218989b013601f3ade3",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] CORPORATE_REGISTRY_LOOKUP_GENERAL → {\"company\":\"Deutsche Bank Aktiengesellschaft\",\"jurisdiction\":\"DE\"}"
+        }
+      ]
+    },
+    {
+      "counterparty": {
+        "name": "Bayer Aktiengesellschaft",
+        "jurisdiction": "DE"
+      },
+      "startedAt": "2026-11-23T12:49:03.172Z",
+      "finishedAt": "2026-11-23T12:54:19.845Z",
+      "payer": "0xB68F6D03159600CB7715f98e9D5D555326fd7666",
+      "overall": "CLEAR",
+      "verdicts": {
+        "sanctions": "CLEAR",
+        "registry": "CLEAR",
+        "filings": "INFO",
+        "news": "CLEAR"
+      },
+      "costUsd": 0.06,
+      "paidCalls": 6,
+      "checks": {
+        "filings": {
+          "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+          "params": {
+            "entity": "Bayer Aktiengesellschaft",
+            "period": "last 12 months"
+          },
+          "answers": [
+            {
+              "minerId": 77131,
+              "miner": "Filing Window",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "entity": "Bayer Aktiengesellschaft",
+                "filing_count": 0,
+                "filings": null,
+                "urls": null
+              },
+              "costUsd": 0.01,
+              "signal": "0x0b1fb1552d164494ba12cd11d414bc9fba9f2af3242917f5710bdb3ce2171207",
+              "receipt": null
+            }
+          ]
+        },
+        "sanctions": {
+          "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+          "params": {
+            "name": "Bayer Aktiengesellschaft"
+          },
+          "answers": [
+            {
+              "minerId": 731002,
+              "miner": "Counterproof Sanctions Screener",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "name": "Bayer Aktiengesellschaft",
+                "matched": false,
+                "matches": null,
+                "lists": [
+                  "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+                  "UN Security Council Consolidated List (published 2026-11-12)",
+                  "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+                  "UK Sanctions List (published 2026-11-10)"
+                ],
+                "match_score": 0
+              },
+              "costUsd": 0.01,
+              "signal": "0x1e4da3691084e4a3a9ef04b046943f87146a87c6c413697c752c1e54db40eab5",
+              "receipt": null
+            },
+            {
+              "minerId": 710637,
+              "miner": "Sanctions Name Evidence",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "name": "Bayer Aktiengesellschaft",
+                "matched": false,
+                "matches": null,
+                "lists": [
+                  "OFAC SDN",
+                  "OFAC Consolidated (non-SDN)",
+                  "UK Sanctions List (entities only)",
+                  "Canada autonomous sanctions (entities only)",
+                  "EU Financial Sanctions (entities only)",
+                  "US BIS Entity List (export controls)",
+                  "US BIS Military End User List (export controls)",
+                  "US BIS Denied Persons List (dated standard export-denial orders)",
+                  "UK Sanctions List (ships)",
+                  "US BIS Entity List (additional primary-row corroborated records)",
+                  "Canada autonomous sanctions (November 5 additional entities)",
+                  "Canada autonomous sanctions (corroborated ships)",
+                  "Canada autonomous sanctions (November 5 Iranian entity amendment)"
+                ],
+                "match_score": 0
+              },
+              "costUsd": 0.01,
+              "signal": "0xd2c61a86ea90e022d9ce6f83452762d441829063a80e7fa6e51a21fc1b39a2d5",
+              "receipt": null
+            }
+          ]
+        },
+        "registry": {
+          "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+          "params": {
+            "company": "Bayer Aktiengesellschaft",
+            "jurisdiction": "DE"
+          },
+          "answers": [
+            {
+              "minerId": 77393,
+              "miner": "ZK Corporate Registry — Exact Identity and Status",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "legal_name": "Bayer Aktiengesellschaft",
+                "registration_id": "HRB 48248",
+                "active": true,
+                "jurisdiction": "DE",
+                "registered_address": "Kaiser-Wilhelm-Allee 1, Leverkusen, DE-NW, 51373, DE",
+                "incorporated": "1952-01-14"
+              },
+              "costUsd": 0.01,
+              "signal": "0xfdbcfa26994fbb0d180e1ec76bb101875e4407eb5cfebfc9a38d83e9e77bdef8",
+              "receipt": null
+            },
+            {
+              "minerId": 5186,
+              "ok": false,
+              "status": 404,
+              "result": null,
+              "error": "miner_not_found",
+              "costUsd": 0,
+              "receipt": null
+            },
+            {
+              "minerId": 7393,
+              "miner": "DataWire Corporate Registry Lookup",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "legal_name": "Bayer Aktiengesellschaft",
+                "registration_id": "HRB 48248",
+                "active": true,
+                "jurisdiction": "DE",
+                "registered_address": "Kaiser-Wilhelm-Allee 1, Leverkusen, DE-NW, 51373, DE",
+                "incorporated": "1952-01-14"
+              },
+              "costUsd": 0.01,
+              "signal": "0x611c39baeaf28f2b7b7b906fab1aca686980c56d3849d6fe435226b1d1f8e9af",
+              "receipt": null
+            }
+          ]
+        },
+        "news": {
+          "intent": "NEWS_SEARCH_GENERAL",
+          "params": {
+            "query": "Bayer Aktiengesellschaft"
+          },
+          "answers": [
+            {
+              "minerId": 7314402,
+              "miner": "Tacitum Adverse Media Screen",
+              "ok": true,
+              "status": 200,
+              "result": {
+                "answer": "No adverse media naming Bayer Aktiengesellschaft found in English-language news over the last 12 months.",
+                "result_count": 0,
+                "sources": null,
+                "brief": "No adverse media on Bayer Aktiengesellschaft in 12 months"
+              },
+              "costUsd": 0.01,
+              "signal": "0xd09016682fc72cfc6edf1308957ff194bd6d131929c691e68f2e36afdef2abea",
+              "receipt": null
+            }
+          ]
+        }
+      },
+      "verification": [
+        {
+          "signal": "0x0b1fb1552d164494ba12cd11d414bc9fba9f2af3242917f5710bdb3ce2171207",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] REGULATORY_FILING_MONITOR_GENERAL → {\"entity\":\"Bayer Aktiengesellschaft\",\"period\":\"last 12 months\"}"
+        },
+        {
+          "signal": "0x1e4da3691084e4a3a9ef04b046943f87146a87c6c413697c752c1e54db40eab5",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] SANCTIONS_SCREENING_MATCH_GENERAL → {\"name\":\"Bayer Aktiengesellschaft\"}"
+        },
+        {
+          "signal": "0xd2c61a86ea90e022d9ce6f83452762d441829063a80e7fa6e51a21fc1b39a2d5",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] SANCTIONS_SCREENING_MATCH_GENERAL → {\"name\":\"Bayer Aktiengesellschaft\"}"
+        },
+        {
+          "signal": "0xfdbcfa26994fbb0d180e1ec76bb101875e4407eb5cfebfc9a38d83e9e77bdef8",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] CORPORATE_REGISTRY_LOOKUP_GENERAL → {\"company\":\"Bayer Aktiengesellschaft\",\"jurisdiction\":\"DE\"}"
+        },
+        {
+          "signal": "0x611c39baeaf28f2b7b7b906fab1aca686980c56d3849d6fe435226b1d1f8e9af",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] CORPORATE_REGISTRY_LOOKUP_GENERAL → {\"company\":\"Bayer Aktiengesellschaft\",\"jurisdiction\":\"DE\"}"
+        },
+        {
+          "signal": "0xd09016682fc72cfc6edf1308957ff194bd6d131929c691e68f2e36afdef2abea",
+          "found": true,
+          "payerMatches": true,
+          "txMatches": true,
+          "publicQuestion": "[intent] NEWS_SEARCH_GENERAL → {\"query\":\"Bayer Aktiengesellschaft\"}"
+        }
+      ]
+    }
+  ]
+}

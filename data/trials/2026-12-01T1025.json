@@ -1,0 +1,30 @@
+{
+  "startedAt": "2026-12-01T10:25:54.057Z",
+  "pool": "0xff7b916dee345bcba14a732685e50a9dc82de309",
+  "minAgeH": 6,
+  "spend": {
+    "payer": "0x5B5a9A053d74E664d4D51A1d8b8db99259978436",
+    "withdrawTx": "0xb8d5817a3529475aadfa01cd5fbc3f9bee264048652640afb6761564e37c6a1c",
+    "anonymitySet": 32,
+    "depositAgeH": 92.4,
+    "costUsd": 0.24,
+    "parties": 4
+  },
+  "trace": {
+    "withdrawBlock": 12249638,
+    "candidates": 32,
+    "chance": 0.03125,
+    "latestDeposit": 0,
+    "latestApproval": 0,
+    "oldestDeposit": 0,
+    "sameRelayer": 0.03125,
+    "freshestDepositor": 0.03125
+  },
+  "deposit": {
+    "desk": "0xce9634B467B5B23dA550f3520e26212e63FE8910",
+    "mintTx": "0xe94edc033ebfb4d9e8d0d26436c4ba1a5a8a983bcf52e0f388c7d351f1b85577",
+    "depositTx": "0x01ed8ba68ff6b1306013b89fbe21f14a943f4dde2618a3b8e18c2fe72d0b020d"
+  },
+  "screened": [],
+  "finishedAt": "2026-12-01T10:38:25.000Z"
+}

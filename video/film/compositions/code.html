@@ -1,0 +1,41 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0A0C10;color:#ECEFF4;font-family:Inter,sans-serif;font-variant-numeric:tabular-nums}
+.paper{position:absolute;inset:0;background:#0A0C10;background-image:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22240%22%20height%3D%22240%22%3E%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.9%22%20numOctaves%3D%222%22%20seed%3D%227%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%201%20%200%200%200%200%201%20%200%200%200%200%201%20%200%200%200%200.05%200%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22240%22%20height%3D%22240%22%20filter%3D%22url(%23n)%22%2F%3E%3C%2Fsvg%3E")}
+.stage{position:absolute;inset:0}
+.line{position:absolute;top:0;bottom:0;left:0;width:2px;background:#D9B36C}
+.mono{font-family:"JetBrains Mono",monospace}
+.disp{font-family:Inter,sans-serif;font-weight:700;letter-spacing:-0.035em;line-height:1.02}
+.ink2{color:#AEB6C4}.ink3{color:#7D8796}.brass{color:#D9B36C}.clear{color:#349A78}.flag{color:#D64B55}
+.row{position:absolute;left:120px;right:120px;height:64px;display:flex;align-items:center;gap:28px;border-bottom:1px solid #232A36;font-family:"JetBrains Mono",monospace;font-size:28px;white-space:nowrap}
+.row .t{color:#7D8796;width:140px;flex:none}.row .i{color:#AEB6C4;width:470px;flex:none;overflow:hidden}.row .p{flex:1;color:#ECEFF4;overflow:hidden}.row .w{color:#7D8796;width:230px;flex:none;text-align:right}
+.panel{position:absolute;background:#141821;border:1px solid #232A36;border-radius:14px;overflow:hidden}
+.sheet{position:absolute;left:100px;top:64px;width:1720px;height:952px;overflow:hidden;border-radius:14px;border:1px solid #2E3644;background:#0F1218}
+.sheet .in{position:absolute;left:0;top:0;width:1920px;height:1400px;transform-origin:0 0}
+.sheet img{position:absolute;left:0;top:0;width:1920px;height:1400px}
+.hl{position:absolute;border:3px solid #D9B36C;border-radius:10px}
+.cap{position:absolute;font-family:Inter,sans-serif;font-weight:700;letter-spacing:-0.02em;font-size:40px;color:#ECEFF4}
+.chip{display:inline-block;padding:10px 18px;border:2px solid currentColor;border-radius:8px;font-family:"JetBrains Mono",monospace;font-size:28px}
+</style>
+  <div id="root" data-composition-id="code" data-width="1920" data-height="1080">
+    <div id="code-stage" class="stage"><div class="paper"></div><div id="code-cam" class="stage"><div class="panel" style="left:100px;top:170px;width:980px;height:560px;padding:48px">
+      <div class="mono ink3" style="font-size:28px">// a developer</div>
+      <div id="cd-1" class="mono" style="font-size:38px;margin-top:22px;line-height:1.6"><span class="brass">const</span> t = tacitum({ funder });</div>
+      <div id="cd-2" class="mono" style="font-size:38px;line-height:1.6"><span class="brass">await</span> t.assess({ name: <span class="clear">"Barclays PLC"</span> });</div></div>
+    <div class="panel" style="left:1120px;top:170px;width:700px;height:560px;padding:44px">
+      <div class="mono ink3" style="font-size:28px">// an AI agent</div>
+      <div id="cd-3" class="mono" style="font-size:28px;margin-top:22px">$ claude mcp add tacitum</div>
+      <div id="cd-t0" class="mono" style="font-size:34px;margin-top:30px">▸ private_assess</div>
+      <div id="cd-t1" class="mono" style="font-size:34px;margin-top:12px">▸ private_ask</div>
+      <div id="cd-t2" class="mono brass" style="font-size:34px;margin-top:12px">▸ pre_trade_check</div>
+      <div id="cd-t3" class="mono brass" style="font-size:34px;margin-top:12px">▸ supplier_check</div></div>
+    <div id="cd-pay" class="disp" style="position:absolute;left:100px;top:780px;font-size:58px">Tacitum pays Telegraph's miners. <span class="ink3">About a cent an answer.</span></div></div>
+      <div id="code-edge" style="position:absolute;left:0;top:0;bottom:0;width:3px;background:#D9B36C"></div></div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#code-stage",{x:1920},{x:0,duration:0.65,ease:"power3.inOut"},0);tl.fromTo("#code-edge",{opacity:1},{opacity:0,duration:0.2},0.65);tl.fromTo("#code-cam",{scale:1},{scale:1.03,duration:9.01,ease:"sine.inOut",transformOrigin:"50% 45%"},0);tl.fromTo("#cd-1",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.75,ease:"steps(30)"},0.65);tl.fromTo("#cd-2",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1,ease:"steps(40)"},1.45);tl.fromTo("#cd-3",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.6,ease:"steps(24)"},2.45);tl.fromTo("#cd-t0",{opacity:0,x:-20,y:0},{opacity:1,x:0,y:0,scale:1,duration:0.4,ease:"power3.out"},3.35);tl.fromTo("#cd-t1",{opacity:0,x:-20,y:0},{opacity:1,x:0,y:0,scale:1,duration:0.4,ease:"power3.out"},3.6);tl.fromTo("#cd-t2",{opacity:0,x:-20,y:0},{opacity:1,x:0,y:0,scale:1,duration:0.4,ease:"power3.out"},3.85);tl.fromTo("#cd-t3",{opacity:0,x:-20,y:0},{opacity:1,x:0,y:0,scale:1,duration:0.4,ease:"power3.out"},4.1);tl.fromTo("#cd-pay",{opacity:0,y:40},{opacity:1,x:0,y:0,scale:1,duration:0.5,ease:"power3.out"},4.85);tl.to("#code-stage",{x:-576,opacity:0.35,duration:0.65,ease:"power3.inOut"},8.36);
+    window.__timelines["code"] = tl;
+  </script>
+</template>

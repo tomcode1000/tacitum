@@ -1,10 +1,10 @@
 {
-  "trials": 4,
-  "updatedAt": "2026-11-28T14:50:01.364Z",
-  "chance": 0.04283735233223724,
-  "latestDeposit": 0.25,
-  "latestApproval": 0.25,
+  "trials": 9,
+  "updatedAt": "2026-12-03T10:28:15.466Z",
+  "chance": 0.03610344480631586,
+  "latestDeposit": 0.1111111111111111,
+  "latestApproval": 0.1111111111111111,
   "oldestDeposit": 0,
-  "sameRelayer": 0.04283735233223724,
-  "freshestDepositor": 0.04283735233223724
+  "sameRelayer": 0.03610344480631586,
+  "freshestDepositor": 0.03610344480631586
 }

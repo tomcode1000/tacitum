@@ -1,0 +1,42 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0A0C10;color:#ECEFF4;font-family:Inter,sans-serif;font-variant-numeric:tabular-nums}
+.paper{position:absolute;inset:0;background:#0A0C10;background-image:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22240%22%20height%3D%22240%22%3E%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.9%22%20numOctaves%3D%222%22%20seed%3D%227%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%201%20%200%200%200%200%201%20%200%200%200%200%201%20%200%200%200%200.05%200%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22240%22%20height%3D%22240%22%20filter%3D%22url(%23n)%22%2F%3E%3C%2Fsvg%3E")}
+.stage{position:absolute;inset:0}
+.line{position:absolute;top:0;bottom:0;left:0;width:2px;background:#D9B36C}
+.mono{font-family:"JetBrains Mono",monospace}
+.disp{font-family:Inter,sans-serif;font-weight:700;letter-spacing:-0.035em;line-height:1.02}
+.ink2{color:#AEB6C4}.ink3{color:#7D8796}.brass{color:#D9B36C}.clear{color:#349A78}.flag{color:#D64B55}
+.row{position:absolute;left:120px;right:120px;height:64px;display:flex;align-items:center;gap:28px;border-bottom:1px solid #232A36;font-family:"JetBrains Mono",monospace;font-size:28px;white-space:nowrap}
+.row .t{color:#7D8796;width:140px;flex:none}.row .i{color:#AEB6C4;width:470px;flex:none;overflow:hidden}.row .p{flex:1;color:#ECEFF4;overflow:hidden}.row .w{color:#7D8796;width:230px;flex:none;text-align:right}
+.panel{position:absolute;background:#141821;border:1px solid #232A36;border-radius:14px;overflow:hidden}
+.sheet{position:absolute;left:100px;top:64px;width:1720px;height:952px;overflow:hidden;border-radius:14px;border:1px solid #2E3644;background:#0F1218}
+.sheet .in{position:absolute;left:0;top:0;width:1920px;height:1400px;transform-origin:0 0}
+.sheet img{position:absolute;left:0;top:0;width:1920px;height:1400px}
+.hl{position:absolute;border:3px solid #D9B36C;border-radius:10px}
+.cap{position:absolute;font-family:Inter,sans-serif;font-weight:700;letter-spacing:-0.02em;font-size:40px;color:#ECEFF4}
+.chip{display:inline-block;padding:10px 18px;border:2px solid currentColor;border-radius:8px;font-family:"JetBrains Mono",monospace;font-size:28px}
+</style>
+  <div id="root" data-composition-id="supplier" data-width="1920" data-height="1080">
+    <div id="supplier-stage" class="stage"><div class="paper"></div><div id="supplier-cam" class="stage"><div class="panel" style="left:100px;top:110px;width:1720px;height:150px;padding:40px">
+      <div id="su-c1" class="mono" style="font-size:30px"><span class="brass">supplier_check</span>({ legalName: "Siemens Aktiengesellschaft", jurisdiction: "DE", … })</div></div>
+    <div id="su-r0" class="row" style="top:320px;height:72px;font-size:30px"><span class="clear" style="width:40px;flex:none">✓</span><span style="width:560px;flex:none;color:#ECEFF4">Legal identity + registry</span><span class="ink2" style="flex:1">2 registries agree · HRB 6684 · active</span><span class="w">receipt</span></div><div id="su-r1" class="row" style="top:404px;height:72px;font-size:30px"><span class="clear" style="width:40px;flex:none">✓</span><span style="width:560px;flex:none;color:#ECEFF4">Sanctions</span><span class="ink2" style="flex:1">2 screens agree · no match</span><span class="w">receipt</span></div><div id="su-r2" class="row" style="top:488px;height:72px;font-size:30px"><span class="clear" style="width:40px;flex:none">✓</span><span style="width:560px;flex:none;color:#ECEFF4">Website</span><span class="ink2" style="flex:1">TLS valid (2 miners) · URL safe (PREFLIGHT)</span><span class="w">receipt</span></div><div id="su-r3" class="row" style="top:572px;height:72px;font-size:30px"><span class="clear" style="width:40px;flex:none">✓</span><span style="width:560px;flex:none;color:#ECEFF4">EUR → USD</span><span class="ink2" style="flex:1">3 sources within 0.5% · $9,233.28</span><span class="w">receipt</span></div><div id="su-r4" class="row" style="top:656px;height:72px;font-size:30px"><span class="clear" style="width:40px;flex:none">✓</span><span style="width:560px;flex:none;color:#ECEFF4">Invoice · PO · acceptance</span><span class="ink2" style="flex:1">12 · 12 · 12 units</span><span class="w">receipt</span></div>
+    <div id="su-v" style="position:absolute;inset:0;opacity:0;background:#0A0C10">
+      <div class="mono ink3" style="position:absolute;left:100px;top:150px;font-size:30px">Siemens AG · invoice €8,400 · the Telegraph team's own example</div>
+      <div id="su-ok" class="panel" style="left:100px;top:250px;width:540px;height:560px;padding:48px;border:3px solid #349A78;opacity:0">
+        <div class="disp clear" style="font-size:96px">APPROVE</div>
+        <div class="mono" style="font-size:28px;margin-top:44px;line-height:1.75">with Tacitum<br>12 invoiced · 12 accepted<br>every check passed</div></div><div id="su-hold" class="panel" style="left:690px;top:250px;width:540px;height:560px;padding:48px;border:3px solid #D64B55;opacity:0">
+        <div class="disp flag" style="font-size:96px">HOLD</div>
+        <div class="mono" style="font-size:28px;margin-top:44px;line-height:1.75">with Tacitum<br>13 invoiced · 12 accepted<br>documents disagree</div></div><div id="su-rev" class="panel" style="left:1280px;top:250px;width:540px;height:560px;padding:48px;border:3px solid #7D8796;opacity:0">
+        <div class="disp ink3" style="font-size:96px">REVIEW</div>
+        <div class="mono" style="font-size:28px;margin-top:44px;line-height:1.75">same agent, no Telegraph<br>sanctions API needed a key<br>no live TLS check</div></div>
+      <div id="su-foot" class="mono ink3" style="position:absolute;left:100px;top:870px;font-size:28px">Never executes a payment. Every fact from 2+ miners, bought by a one-time wallet.</div></div></div>
+      <div id="supplier-edge" style="position:absolute;left:0;top:0;bottom:0;width:3px;background:#D9B36C"></div></div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#supplier-stage",{x:1920},{x:0,duration:0.65,ease:"power3.inOut"},0);tl.fromTo("#supplier-edge",{opacity:1},{opacity:0,duration:0.2},0.65);tl.fromTo("#supplier-cam",{scale:1},{scale:1.03,duration:20.94,ease:"sine.inOut",transformOrigin:"50% 45%"},0);tl.fromTo("#su-c1",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:2,ease:"steps(60)"},0.65);tl.fromTo("#su-r0",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1.25,ease:"steps(50)"},2.65);tl.fromTo("#su-r1",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1.25,ease:"steps(50)"},3.7);tl.fromTo("#su-r2",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1.25,ease:"steps(50)"},4.75);tl.fromTo("#su-r3",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1.25,ease:"steps(50)"},5.8);tl.fromTo("#su-r4",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1.25,ease:"steps(50)"},6.85);tl.fromTo("#su-v",{opacity:0},{opacity:1,duration:0.3,ease:"power1.out"},8.81);tl.fromTo("#su-ok",{opacity:0,scale:1.25,rotation:-3},{opacity:1,scale:1,rotation:0,duration:0.38,ease:"back.out(2.2)"},10.71);tl.fromTo("#su-hold",{opacity:0,scale:1.3,rotation:3},{opacity:1,scale:1,rotation:0,duration:0.32,ease:"back.out(2.4)"},13.11);tl.fromTo("#su-rev",{opacity:0,y:30},{opacity:1,x:0,y:0,scale:1,duration:0.5,ease:"power3.out"},15.51);tl.fromTo("#su-foot",{opacity:0},{opacity:1,duration:0.4,ease:"power1.out"},16.11);
+    window.__timelines["supplier"] = tl;
+  </script>
+</template>

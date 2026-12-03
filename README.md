@@ -2,6 +2,7 @@
 
 [![tests](https://github.com/tomcode1000/tacitum/actions/workflows/test.yml/badge.svg)](https://github.com/tomcode1000/tacitum/actions/workflows/test.yml)
 [![test count](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ftomcode1000%2Ftacitum%2Fmain%2Fdocs%2Fassets%2Ftest-summary.json&query=%24.label&label=tests&color=brightgreen)](docs/assets/test-summary.json)
+[![coverage](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ftomcode1000%2Ftacitum%2Fmain%2Fdocs%2Fassets%2Ftest-summary.json&query=%24.coverageLabel&label=coverage&color=brightgreen)](docs/TESTS.md)
 [![CodeQL](https://github.com/tomcode1000/tacitum/actions/workflows/codeql.yml/badge.svg)](https://github.com/tomcode1000/tacitum/actions/workflows/codeql.yml)
 [![live demo](https://img.shields.io/badge/live%20demo-tacitum-c9a227)](https://tacitum.54-255-109-186.sslip.io)
 [![Telegraph](https://img.shields.io/badge/built%20on-Telegraph-1f2937)](https://telegraphprotocol.com)
@@ -12,6 +13,8 @@
 
 Tacitum is the dark pool for due diligence. Agents and desks buy counterparty checks hidden among decoys, paid from a sanctions-screened pool, with every answer receipted on Telegraph and a sealed record that only the auditor's key can open.
 
+Every claim on this page cites its source: **M** = our saved measurement, **C** = the line of code, **T** = the test, **R** = an outside record (Telegraph, Etherscan, Anjoman). All of them are listed in [docs/REFERENCES.md](docs/REFERENCES.md).
+
 ## For judges
 
 **Check it in two minutes. No wallet, keys or money needed:**
@@ -19,36 +22,38 @@ Tacitum is the dark pool for due diligence. Agents and desks buy counterparty ch
 ```bash
 git clone https://github.com/tomcode1000/tacitum && cd tacitum
 npm ci      # about a minute (Node 20+)
-npm test    # 99 tests pass in about 30 seconds, the same suite as CI
+npm test    # 147 tests pass in about 35 seconds, the same suite as CI
 ```
 
 | Claim | Proof |
 |---|---|
-| Every answer is a real, paid Telegraph answer with a receipt | [EVIDENCE §1](EVIDENCE.md#1-every-answer-is-a-real-paid-telegraph-answer) |
-| The desk's wallet never touches the purchase | [EVIDENCE §2](EVIDENCE.md#2-the-desks-wallet-never-touches-the-purchase) |
-| Every pool depositor is sanctions-screened through Telegraph first | [EVIDENCE §3](EVIDENCE.md#3-every-depositor-is-screened-through-telegraph-first) |
-| The market can't tell who was screened (best attacker 0.31 vs a blind 0.25, 32 live runs) | [EVIDENCE §4](EVIDENCE.md#4-the-market-cannot-tell-who-was-screened) |
-| An auditor can re-check every claim, and nobody else can | [EVIDENCE §5](EVIDENCE.md#5-an-auditor-can-re-check-everything-and-nobody-else-can) |
-| Supplier check: APPROVE with receipts where the open web stops at REVIEW | [EVIDENCE](EVIDENCE.md#supplier-check-before-payment-tacitum) |
-| Pre-trade check: GO on a clean wallet, STOP on an OFAC-listed one | [EVIDENCE](EVIDENCE.md#pre-trade-check-tacitum-using-the-pool-depth-miner) |
-| Adverse-media miner, active on Anjoman | [EVIDENCE](EVIDENCE.md#second-entry-the-adverse-media-miner-track-02) |
-| Pool-depth miner: 12 of 12 within 2% of GeckoTerminal | [EVIDENCE](EVIDENCE.md#third-entry-the-pool-depth-miner-track-02) |
+| Every answer is a real, paid Telegraph answer with a receipt [[M6]](docs/REFERENCES.md#m6) [[R2]](docs/REFERENCES.md#r2) | [EVIDENCE §1](EVIDENCE.md#1-every-answer-is-a-real-paid-telegraph-answer) |
+| The desk's wallet never touches the purchase [[C6]](docs/REFERENCES.md#c6) | [EVIDENCE §2](EVIDENCE.md#2-the-desks-wallet-never-touches-the-purchase) |
+| Every pool depositor is sanctions-screened through Telegraph first [[C7]](docs/REFERENCES.md#c7) | [EVIDENCE §3](EVIDENCE.md#3-every-depositor-is-screened-through-telegraph-first) |
+| The market can't tell who was screened (best attacker 0.31 vs a blind 0.25, 32 live runs) [[M2]](docs/REFERENCES.md#m2) | [EVIDENCE §4](EVIDENCE.md#4-the-market-cannot-tell-who-was-screened) |
+| An auditor can re-check every claim, and nobody else can [[C11]](docs/REFERENCES.md#c11) [[M7]](docs/REFERENCES.md#m7) | [EVIDENCE §5](EVIDENCE.md#5-an-auditor-can-re-check-everything-and-nobody-else-can) |
+| Supplier check: APPROVE with receipts where the open web stops at REVIEW [[M10]](docs/REFERENCES.md#m10) [[T5]](docs/REFERENCES.md#t5) | [EVIDENCE](EVIDENCE.md#supplier-check-before-payment-tacitum) |
+| Pre-trade check: GO on a clean wallet, STOP on an OFAC-listed one [[M9]](docs/REFERENCES.md#m9) | [EVIDENCE](EVIDENCE.md#pre-trade-check-tacitum-using-the-pool-depth-miner) |
+| Adverse-media miner, active on Anjoman [[R4]](docs/REFERENCES.md#r4) [[M12]](docs/REFERENCES.md#m12) | [EVIDENCE](EVIDENCE.md#second-entry-the-adverse-media-miner-track-02) |
+| Pool-depth miner: 12 of 12 within 2% of GeckoTerminal [[M14]](docs/REFERENCES.md#m14) | [EVIDENCE](EVIDENCE.md#third-entry-the-pool-depth-miner-track-02) |
+| Tested other builders' miners through Tacitum (DelayClaim, a route-ETA miner) [[M16]](docs/REFERENCES.md#m16) [[M18]](docs/REFERENCES.md#m18) | [EVIDENCE](EVIDENCE.md#other-builders-miners-tested-through-tacitum) |
+| Every test, and coverage by file [[M20]](docs/REFERENCES.md#m20) | [docs/TESTS.md](docs/TESTS.md) |
 | What is **not** proven yet | [EVIDENCE](EVIDENCE.md#what-is-not-proven-yet) |
 
 Live site: https://tacitum.54-255-109-186.sslip.io. Everything runs on Sepolia testnet against Telegraph's public devnode. The paid runs need a funded testnet wallet (see [Run](#run-this-repo)); the tests and the saved records do not.
 
 Telegraph Hackathon Season II, three entries:
 - **Track 01, Apps & Agents** (Mission 03, Institutional Markets): Tacitum itself, this README.
-- **Track 02, Miners / Providers**: the `tacitum-adverse-media` miner, [active on Anjoman](https://anjoman.ai/dashboard/explore/miners/tacitum-adverse-media); see [miner/README.md](miner/README.md). Blind-test precision 0.91, recall 0.71.
-- **Track 02, Miners / Providers**: the `tacitum-pool-depth` miner for `LIQUIDITY_DEPTH_VERIFY_GENERAL`, the most-failed intent on the network (603 asks, 32% usable). It reads Solana pools no miner could, covering 230 of the 402 asks that had never been answered, and declines with a reason where reserves can't be attributed. 12 of 12 within 2% of GeckoTerminal; see [depth-miner/README.md](depth-miner/README.md).
+- **Track 02, Miners / Providers**: the `tacitum-adverse-media` miner, [active on Anjoman](https://anjoman.ai/dashboard/explore/miners/tacitum-adverse-media); see [miner/README.md](miner/README.md). Blind-test precision 0.91, recall 0.71 [[M12]](docs/REFERENCES.md#m12).
+- **Track 02, Miners / Providers**: the `tacitum-pool-depth` miner for `LIQUIDITY_DEPTH_VERIFY_GENERAL`, the most-failed intent on the network (603 asks, 32% usable) [[M13]](docs/REFERENCES.md#m13). It reads Solana pools no miner could, covering 230 of the 402 asks that had never been answered, and declines with a reason where reserves can't be attributed. 12 of 12 within 2% of GeckoTerminal [[M14]](docs/REFERENCES.md#m14); see [depth-miner/README.md](depth-miner/README.md).
 
 | | |
 |---|---|
-| **Hidden from the market** | Who was screened (real target among matched decoys; attackers within sampling error of chance: best 0.31, 95% interval 0.18–0.49, 32 live runs) and who asked (payer funded by a zero-knowledge withdraw) |
-| **Clean by construction** | Every pool depositor is sanctions-screened through Telegraph before their money can be spent; the receipt is on chain with the approval |
-| **Provable to anyone** | Every answer keeps its Telegraph receipt; 6 of 6 verified in the live run |
-| **Open to the auditor** | Each assessment is sealed to an auditor key; the auditor re-checks all 27 claims of the live run against public data |
-| **Tested** | 99 automated tests, run in CI on every push with CodeQL scanning: circuit, Merkle tree, audit envelope, spend caps, screening fallback, watchlist monitor, privacy tracer, headline classifier, the pool-depth miner (reserve rule, Raydium and PumpSwap layouts, declines, time budget), the pre-trade check (every verdict, decoy mix), the supplier check (every APPROVE / HOLD / REVIEW rule, the invoice match), and the pool contract on a local chain (deposits, screening, reclaim, withdraw, double spend, bound recipients) |
+| **Hidden from the market** | Who was screened (real target among matched decoys; attackers within sampling error of chance: best 0.31, 95% interval 0.18–0.49, 32 live runs [[M2]](docs/REFERENCES.md#m2)) and who asked (payer funded by a zero-knowledge withdraw [[C6]](docs/REFERENCES.md#c6)) |
+| **Clean by construction** | Every pool depositor is sanctions-screened through Telegraph before their money can be spent; the receipt is on chain with the approval [[C7]](docs/REFERENCES.md#c7) |
+| **Provable to anyone** | Every answer keeps its Telegraph receipt; 6 of 6 verified in the live run [[M6]](docs/REFERENCES.md#m6) |
+| **Open to the auditor** | Each assessment is sealed to an auditor key; the auditor re-checks all 27 claims of the live run against public data [[M7]](docs/REFERENCES.md#m7) |
+| **Tested** | 147 automated tests, 80% line coverage of the library [[M20]](docs/REFERENCES.md#m20), run in CI on every push with CodeQL scanning. Every rule, money path and failure path: the assessment verdicts and which miners get paid, the paid Telegraph client (signed escrow payments, price cap, retries), decoy matching and cover sets, the private bundle, the audit envelope and verifier, spend caps, the screening fallback, the watchlist monitor, the privacy tracer, both miners, the pre-trade check, the supplier check (including a replay of the saved live Siemens runs), and the pool contract on a local chain. Full list: [docs/TESTS.md](docs/TESTS.md) |
 
 **Judges:** [EVIDENCE.md](EVIDENCE.md) is a two-minute path with a verify link for every claim. [THREAT-MODEL.md](THREAT-MODEL.md) covers who can learn what, and the mainnet checklist.
 
@@ -56,11 +61,11 @@ Telegraph Hackathon Season II, three entries:
 
 ## In one live run (15 Nov 2026, Sepolia)
 
-- A desk's deposit entered a pool where **every depositor is screened through Telegraph sanctions** first; that pool held 16 approved deposits. The current pool (v4) holds 31 (28 Nov 2026), each approved with a Telegraph receipt.
+- A desk's deposit entered a pool where **every depositor is screened through Telegraph sanctions** first; at the withdraw that pool held 8 approved deposits [[M4]](docs/REFERENCES.md#m4). The current pool (v4) held 34 at the 3 Dec 2026 trial, each approved with a Telegraph receipt [[M5]](docs/REFERENCES.md#m5).
 - A zero-knowledge withdraw funded a **brand-new payer from the pool**, so the desk's wallet never appears.
-- The payer bought a full assessment of Barclays PLC **among 3 matched decoys**. Over 32 live runs the best attacker picks the real company 31% of the time (95% interval 18–49%) against a blind 25%.
+- The payer bought a full assessment of Barclays PLC **among 3 matched decoys**. Over 32 live runs the best attacker picks the real company 31% of the time (95% interval 18–49%) against a blind 25% [[M2]](docs/REFERENCES.md#m2).
 - News came from **our own adverse-media miner**, registered on Telegraph.
-- **6 of 6 receipts** verify against Telegraph's public signal record.
+- **6 of 6 receipts** verify against Telegraph's public signal record [[M6]](docs/REFERENCES.md#m6).
 
 ![The assessment memo: every answer links to its Telegraph receipt](docs/screenshots/product-memo.png)
 
@@ -76,7 +81,7 @@ A desk that screens a counterparty through Telegraph tells everyone watching who
 
 ## Journey
 
-**Decoys that hold up (4–13 Nov).** Each real assessment is bought together with 3 decoys. With random decoys our attacker found the real one every time. Five rounds later, after matching fame, name format, registry answers and SEC filings, and fixing the decoy groups across runs, every attacker is at chance.
+**Decoys that hold up (4–13 Nov).** Each real assessment is bought together with 3 decoys. With random decoys our attacker found the real one every time. Five rounds later, after matching fame, name format, registry answers and SEC filings, and fixing the decoy groups across runs, every attacker is within sampling error of chance [[M3]](docs/REFERENCES.md#m3) [[M2]](docs/REFERENCES.md#m2).
 
 ![Privacy experiment v5: random decoys are caught every time; matched decoys leave every attacker at 0.25](docs/screenshots/experiment-v5.png)
 
@@ -87,16 +92,17 @@ A desk that screens a counterparty through Telegraph tells everyone watching who
 | v2 | 0.57 | match registry answers |
 | v3 | 0.45 | match SEC filer status |
 | v4 | 0.38 | match filing volume |
-| v5 | 0.25 | fixed decoy groups, re-probed miners |
+| v5 | 0.26 | fixed decoy groups, re-probed miners |
+| v6 | 0.31 (32 runs, 95% interval 0.18–0.49) | twice the runs, current miners |
 
 ## What Tacitum does
 
-An agent assesses a counterparty (sanctions, company registry, on-chain activity, filings) with intelligence bought through Telegraph, and:
+An agent assesses a counterparty (sanctions from two miners, company registry, regulatory filings, adverse news [[C12]](docs/REFERENCES.md#c12)) with intelligence bought through Telegraph, and:
 
-- **hides the payer**: each purchase comes from a one-time wallet funded from a pool that only screened depositors can enter
-- **hides the question**: the real request is sent among paid decoys drawn from the live feed
-- **keeps the proof**: every receipt stays verifiable, and an auditor's viewing key reveals the full record
-- **measures the privacy**: an attacker model is run against our own traffic and its success rate is published
+- **hides the payer**: each purchase comes from a one-time wallet funded from a pool that only screened depositors can enter [[C5]](docs/REFERENCES.md#c5) [[C7]](docs/REFERENCES.md#c7)
+- **hides the question**: the real request is bought among paid decoys, matched companies an observer cannot tell apart from it [[C2]](docs/REFERENCES.md#c2) [[C4]](docs/REFERENCES.md#c4)
+- **keeps the proof**: every receipt stays verifiable, and an auditor's viewing key reveals the full record [[C10]](docs/REFERENCES.md#c10) [[C11]](docs/REFERENCES.md#c11)
+- **measures the privacy**: attackers are run against our own traffic and their success rate is published [[C1]](docs/REFERENCES.md#c1) [[C9]](docs/REFERENCES.md#c9) [[M5]](docs/REFERENCES.md#m5)
 
 It is a layer on top of Telegraph. Every answer is still bought from Telegraph miners.
 
@@ -106,11 +112,11 @@ Each check is a library method and an MCP tool. Each buys its answers from a one
 
 | Check | Call | Answers | Evidence |
 |---|---|---|---|
-| **Counterparty assessment** | `t.assess()` / `private_assess` | Sanctions, registry, on-chain activity, filings and adverse media on a company or wallet; a sealed memo | [EVIDENCE.md](EVIDENCE.md) |
-| **Pre-trade check** | `t.preTrade()` / `pre_trade_check` | Before a Solana swap: pool depth and price impact at your size, plus sanctions on the counterparty. GO, CAUTION, HOLD or STOP | [evidence/pretrade-2026-11-28.json](evidence/pretrade-2026-11-28.json) |
-| **Supplier check** | `t.supplierCheck()` / `supplier_check` | Before an invoice is paid: legal identity (two registries), sanctions (three screens), the website's TLS certificate and URL safety, a sourced FX rate, and the invoice / PO / goods-received match. APPROVE, HOLD or REVIEW; never moves money | [docs/supplier-with-without-telegraph.md](docs/supplier-with-without-telegraph.md) |
+| **Counterparty assessment** | `t.assess()` / `private_assess` | Sanctions (two miners), registry, regulatory filings and adverse media on a company; a sealed memo | [EVIDENCE.md](EVIDENCE.md), [[M6]](docs/REFERENCES.md#m6) |
+| **Pre-trade check** | `t.preTrade()` / `pre_trade_check` | Before a Solana swap: pool depth and price impact at your size, plus sanctions on the counterparty. GO, CAUTION, HOLD or STOP | [evidence/pretrade-2026-11-28.json](evidence/pretrade-2026-11-28.json), [[M9]](docs/REFERENCES.md#m9) |
+| **Supplier check** | `t.supplierCheck()` / `supplier_check` | Before an invoice is paid: legal identity (two registries), sanctions (three screens), the website's TLS certificate and URL safety, a sourced FX rate, and the invoice / PO / goods-received match. APPROVE, HOLD or REVIEW; never moves money | [docs/supplier-with-without-telegraph.md](docs/supplier-with-without-telegraph.md), [[M10]](docs/REFERENCES.md#m10) |
 
-The supplier check is the Telegraph team's own Siemens payment-release example. Run by the same agent with and without Telegraph, it could APPROVE with a receipt for every check; on the open web the agent had to stop at REVIEW (the sanctions API wanted a key, no live TLS check, the ECB rate service was down). 5 of 5 test cases were decided as expected. It does not yet check that the invoice's bank account belongs to the supplier.
+The supplier check is the Telegraph team's own Siemens payment-release example. Run by the same agent with and without Telegraph, it could APPROVE with a receipt for every check; on the open web the agent had to stop at REVIEW (the sanctions API wanted a key, no live TLS check, the ECB rate service was down). 5 of 5 test cases were decided as expected [[M11]](docs/REFERENCES.md#m11), and the saved live answers replay offline to the same decisions [[T5]](docs/REFERENCES.md#t5). It does not yet check that the invoice's bank account belongs to the supplier.
 
 ## Status
 
@@ -156,7 +162,7 @@ const run = await t.monitor([{ name: "Tesco PLC", jurisdiction: "GB" }, { name: 
 
 From this repo: `node scripts/monitor.mjs watchlists/uk-suppliers.json [--pool]` saves the run to `assessments/monitor/` and prints what changed since the last run. Run it from cron or a systemd timer for daily monitoring.
 
-Spend caps are on by default: at most $0.10 per miner payment and $2.00 per `tacitum()` instance. Pass `maxPerPaymentUsd` / `maxTotalUsd` to change them. A call that would pass the cap throws before any money moves.
+Spend caps are on by default: at most $0.10 per miner payment and $2.00 per `tacitum()` instance [[C13]](docs/REFERENCES.md#c13). Pass `maxPerPaymentUsd` / `maxTotalUsd` to change them. A call that would pass the cap throws before any money moves.
 
 Pool mode: pass `pool: { relayer }` (a separate wallet with Sepolia ETH) and each one-time payer is funded by a zero-knowledge withdraw from the screened pool instead of by the funder. `t.deposit()` adds the funder's deposit; `t.poolStatus()` shows the approved set.
 
@@ -184,6 +190,21 @@ Tools: `private_assess` (name, jurisdiction, k) returns the memo; `private_ask` 
 ## Run (this repo)
 
 Node 20 or later.
+
+Free, no wallet needed:
+
+```bash
+npm ci
+npm test                              # 147 tests, about 35 s
+node scripts/test-summary.mjs         # the same with coverage; rewrites docs/TESTS.md and the badge data
+node scripts/experiment.mjs score     # re-scores the 32 saved privacy runs (data/privacy-results.json)
+node miner/eval/run.mjs               # adverse-media classifier: tuning, holdout and blind sets
+node benchmarks/liquidity-depth/eval.mjs --reuse   # pool-depth accuracy against the frozen GeckoTerminal sets
+node scripts/audit.mjs open assessments/audit/2026-11-15-private-barclays-plc.audit.json --verify   # needs the auditor key; output saved in evidence/
+npm run web:build && npm run web      # the site on http://localhost:8080
+```
+
+Paid, on Sepolia testnet (needs a funded testnet key):
 
 ```bash
 npm install

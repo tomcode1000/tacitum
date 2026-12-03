@@ -1,0 +1,30 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0A0C10;color:#ECEFF4;font-family:Inter,sans-serif;font-variant-numeric:tabular-nums}
+.paper{position:absolute;inset:0;background:#0A0C10;background-image:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22240%22%20height%3D%22240%22%3E%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.9%22%20numOctaves%3D%222%22%20seed%3D%227%22%2F%3E%3CfeColorMatrix%20values%3D%220%200%200%200%201%20%200%200%200%200%201%20%200%200%200%200%201%20%200%200%200%200.05%200%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22240%22%20height%3D%22240%22%20filter%3D%22url(%23n)%22%2F%3E%3C%2Fsvg%3E")}
+.stage{position:absolute;inset:0}
+.line{position:absolute;top:0;bottom:0;left:0;width:2px;background:#D9B36C}
+.mono{font-family:"JetBrains Mono",monospace}
+.disp{font-family:Inter,sans-serif;font-weight:700;letter-spacing:-0.035em;line-height:1.02}
+.ink2{color:#AEB6C4}.ink3{color:#7D8796}.brass{color:#D9B36C}.clear{color:#349A78}.flag{color:#D64B55}
+.row{position:absolute;left:120px;right:120px;height:64px;display:flex;align-items:center;gap:28px;border-bottom:1px solid #232A36;font-family:"JetBrains Mono",monospace;font-size:28px;white-space:nowrap}
+.row .t{color:#7D8796;width:140px;flex:none}.row .i{color:#AEB6C4;width:470px;flex:none;overflow:hidden}.row .p{flex:1;color:#ECEFF4;overflow:hidden}.row .w{color:#7D8796;width:230px;flex:none;text-align:right}
+.panel{position:absolute;background:#141821;border:1px solid #232A36;border-radius:14px;overflow:hidden}
+.sheet{position:absolute;left:100px;top:64px;width:1720px;height:952px;overflow:hidden;border-radius:14px;border:1px solid #2E3644;background:#0F1218}
+.sheet .in{position:absolute;left:0;top:0;width:1920px;height:1400px;transform-origin:0 0}
+.sheet img{position:absolute;left:0;top:0;width:1920px;height:1400px}
+.hl{position:absolute;border:3px solid #D9B36C;border-radius:10px}
+.cap{position:absolute;font-family:Inter,sans-serif;font-weight:700;letter-spacing:-0.02em;font-size:40px;color:#ECEFF4}
+.chip{display:inline-block;padding:10px 18px;border:2px solid currentColor;border-radius:8px;font-family:"JetBrains Mono",monospace;font-size:28px}
+</style>
+  <div id="root" data-composition-id="depth" data-width="1920" data-height="1080">
+    <div id="depth-stage" class="stage"><div class="paper"></div><div id="depth-cam" class="stage"><div style="position:absolute;inset:0;perspective:2400px"><div class="sheet" id="dp-sheet" style="transform-origin:50% 60%"><div class="in" id="dp-in" style="transform:scale(0.896)"><img src="assets/shots/depth-bison.png" alt=""><div id="dp-h0" class="hl" style="left:150px;top:350px;width:520px;height:75px;opacity:0"></div><div id="dp-h1" class="hl" style="left:1372px;top:490px;width:120px;height:100px;opacity:0"></div><div id="dp-h2" class="hl" style="left:1528px;top:370px;width:236px;height:42px;opacity:0"></div></div></div></div><div id="dp-cap" class="cap" style="left:100px;top:960px;font-size:30px;opacity:0;background:#0A0C10;padding:12px 22px;border-radius:8px;border:1px solid #2E3644">tacitum-pool-depth · free to try on our site</div></div>
+      <div id="depth-edge" style="position:absolute;left:0;top:0;bottom:0;width:3px;background:#D9B36C"></div></div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#depth-stage",{x:1920},{x:0,duration:0.65,ease:"power3.inOut"},0);tl.fromTo("#depth-edge",{opacity:1},{opacity:0,duration:0.2},0.65);tl.fromTo("#dp-sheet",{rotationX:16,rotationY:-9,z:-160},{rotationX:0,rotationY:0,z:0,duration:2.2,ease:"power3.out"},0);tl.fromTo("#dp-in",{scale:0.896,x:0,y:0},{scale:1.02,x:-150,y:-300,duration:10.02,ease:"sine.inOut"},0);tl.fromTo("#dp-h0",{clipPath:"inset(0 100% 100% 0)",opacity:1},{clipPath:"inset(0 0% 0% 0)",opacity:1,duration:0.45,ease:"power2.out"},1.65);tl.fromTo("#dp-h1",{clipPath:"inset(0 100% 100% 0)",opacity:1},{clipPath:"inset(0 0% 0% 0)",opacity:1,duration:0.45,ease:"power2.out"},4.05);tl.fromTo("#dp-h2",{clipPath:"inset(0 100% 100% 0)",opacity:1},{clipPath:"inset(0 0% 0% 0)",opacity:1,duration:0.45,ease:"power2.out"},6.85);tl.fromTo("#dp-cap",{opacity:0},{opacity:1,duration:0.35,ease:"power1.out"},1.05);tl.to("#depth-stage",{x:-576,opacity:0.35,duration:0.65,ease:"power3.inOut"},9.37);
+    window.__timelines["depth"] = tl;
+  </script>
+</template>

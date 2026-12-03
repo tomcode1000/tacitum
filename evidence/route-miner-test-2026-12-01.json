@@ -1,0 +1,73 @@
+{
+ "at": "2026-12-01T10:41:34.343Z",
+ "miner": 7319206,
+ "payer": "0xa63a44d6D4316556b3C7E8299C14e7fE540694BF",
+ "results": [
+  {
+   "origin": "Lagos, Nigeria",
+   "destination": "Accra, Ghana",
+   "why": "their headline route: expect borders Nigeria, Benin, Togo, Ghana",
+   "ok": true,
+   "status": 200,
+   "result": {
+    "duration": 24383
+   },
+   "signal": "0xad6ef6d384d6667f5d96f6ee7e1dc41bd21d7de17bebfd039475a0fa8f91be34"
+  },
+  {
+   "origin": "Lagos",
+   "destination": "Accra",
+   "why": "ambiguous origin: expect a question back, not a guess",
+   "ok": true,
+   "status": 200,
+   "result": {
+    "duration": 24383
+   },
+   "signal": "0xbd71acaa2d0b093b706f125e6cf2687206245ed3c7a6566d97392427aa272e6e"
+  },
+  {
+   "origin": "Nairobi, Kenya",
+   "destination": "Kampala, Uganda",
+   "why": "East African corridor via Malaba or Busia",
+   "ok": true,
+   "status": 200,
+   "result": {
+    "duration": 31847
+   },
+   "signal": "0xc6c6b8d30cf7be065c2aa2f879086b256358b8507c6e2b88dace0e12c8708eb9"
+  },
+  {
+   "origin": "Dover, UK",
+   "destination": "Calais, France",
+   "why": "a sea crossing: expect a ferry flag",
+   "ok": true,
+   "status": 200,
+   "result": {
+    "duration": 4163
+   },
+   "signal": "0x265cca7de6c18e97c622ee4f8e10073e95bc1b91967549b9cc9caa1945658a49"
+  },
+  {
+   "origin": "Paris, France",
+   "destination": "Barcelona, Spain",
+   "why": "their stated gap: time but maybe no border list",
+   "ok": true,
+   "status": 200,
+   "result": {
+    "duration": 39049
+   },
+   "signal": "0xc79385ac54992ecf571e8afd84f24c331d533371ecf3fd9230ca666557d0cf0b"
+  },
+  {
+   "origin": "Springfield",
+   "destination": "Shelbyville",
+   "why": "ambiguous and partly fictional: expect an honest decline",
+   "ok": true,
+   "status": 200,
+   "result": {
+    "duration": 23569
+   },
+   "signal": "0x99014e8d5ff1696c24b3edf44c894f4343a21989efd5bdb1ad797ffa732578a4"
+  }
+ ]
+}

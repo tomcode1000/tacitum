@@ -1,0 +1,36 @@
+Audit record: Siemens Aktiengesellschaft (DE) · CLEAR · 2026-11-23T12:54:10.819Z
+  desk wallet   0x631c5F4A9Ae5618529E1dFEEF05af867aF4A165d
+  real target   Siemens Aktiengesellschaft   decoys: Volkswagen Aktiengesellschaft, Deutsche Bank Aktiengesellschaft, Bayer Aktiengesellschaft
+  payer         0xB68F6D03159600CB7715f98e9D5D555326fd7666   cost $0.22
+  funding       screened pool 0xff7b916dee345bcba14a732685e50a9dc82de309, withdraw 0xbc13b908abba671589e6ef600011d03a5b38aa9bc68cbab9722f6c144eba0462
+  verdicts      sanctions CLEAR · registry CLEAR · filings INFO · news CLEAR
+  ✓ REAL  Siemens Aktiengesellschaft   registry  receipt 0x0228b4f0a9… paid by the payer
+  ✓ REAL  Siemens Aktiengesellschaft   registry  receipt 0x1d8ac19c0b… paid by the payer
+  ✓ REAL  Siemens Aktiengesellschaft   filings   receipt 0x84721005c1… paid by the payer
+  ✓ REAL  Siemens Aktiengesellschaft   sanctions receipt 0xaee5c7955e… paid by the payer
+  ✓ REAL  Siemens Aktiengesellschaft   sanctions receipt 0x08b9d20340… paid by the payer
+  ✓ REAL  Siemens Aktiengesellschaft   news      receipt 0x2df7851596… paid by the payer
+  ✓ decoy Volkswagen Aktiengesellschaft news      receipt 0xe3b2899157… paid by the payer
+  ✓ decoy Volkswagen Aktiengesellschaft sanctions receipt 0xfe742a772e… paid by the payer
+  ✓ decoy Volkswagen Aktiengesellschaft sanctions receipt 0x5d99046afa… paid by the payer
+  ✓ decoy Volkswagen Aktiengesellschaft registry  receipt 0xb1ea95e5ff… paid by the payer
+  ✓ decoy Volkswagen Aktiengesellschaft registry  receipt 0x0cca3829d1… paid by the payer
+  ✓ decoy Deutsche Bank Aktiengesellschaft news      receipt 0x8dad56f47d… paid by the payer
+  ✓ decoy Deutsche Bank Aktiengesellschaft sanctions receipt 0x5808d1a018… paid by the payer
+  ✓ decoy Deutsche Bank Aktiengesellschaft sanctions receipt 0xa9630e9a31… paid by the payer
+  ✓ decoy Deutsche Bank Aktiengesellschaft registry  receipt 0x77aae2b19a… paid by the payer
+  ✓ decoy Deutsche Bank Aktiengesellschaft registry  receipt 0x3667453510… paid by the payer
+  ✓ decoy Bayer Aktiengesellschaft     filings   receipt 0x0b1fb1552d… paid by the payer
+  ✓ decoy Bayer Aktiengesellschaft     sanctions receipt 0x1e4da36910… paid by the payer
+  ✓ decoy Bayer Aktiengesellschaft     sanctions receipt 0xd2c61a86ea… paid by the payer
+  ✓ decoy Bayer Aktiengesellschaft     registry  receipt 0xfdbcfa2699… paid by the payer
+  ✓ decoy Bayer Aktiengesellschaft     registry  receipt 0x611c39baea… paid by the payer
+  ✓ decoy Bayer Aktiengesellschaft     news      receipt 0xd09016682f… paid by the payer
+  ✓ note opens to the stated commitment
+  ✓ deposit by the desk's wallet 0x631c5F4A… (tx 0x07ea8c7c33…)
+  ✓ deposit approved after screening (signal 0x2a08ef41b2…)
+  ✓ screening receipt on Telegraph says the depositor is not sanctioned
+  ✓ withdraw spent exactly this note (nullifier hash matches)
+  ✓ withdraw funded the payer that bought every receipt
+
+VERIFIED: every claim in the record checks out against public data (28 checks).
